@@ -12,11 +12,8 @@ temps: 30 min
 
 ## ⚠️ À savoir
 
-- **La sauce tahini se fige avant de devenir lisse.** Quand on ajoute le citron,
-  elle devient épaisse et granuleuse : c'est normal. On continue d'ajouter de
-  l'eau froide en fouettant, et d'un coup elle devient crémeuse.
-- Le cabillaud cuit vite. Il est prêt quand il est blanc opaque et qu'il
-  s'effeuille à la fourchette. Au-delà, il devient sec.
+- **La sauce tahini se fige avant de devenir lisse.** Quand on ajoute le citron, elle devient épaisse et granuleuse : c'est normal. On continue d'ajouter de l'eau froide en fouettant, et d'un coup elle devient crémeuse.
+- Le cabillaud cuit vite. Il est prêt quand il est blanc opaque et qu'il s'effeuille à la fourchette. Au-delà, il devient sec.
 - Sugar snaps : 3 min maximum, ils doivent rester croquants.
 
 ## Ingrédients
@@ -32,29 +29,18 @@ temps: 30 min
 
 ## Étapes
 
-1. **Minute 0.** Préchauffer le four à **200 °C, chaleur tournante**. Mettre la
-   bouilloire en marche.
-2. **Minute 2.** Huiler un plat allant au four (1 cuillère à soupe). Poser le
-   cabillaud, saler, poivrer, ajouter 3 rondelles de citron par-dessus. Garder
-   l'autre moitié du citron pour la sauce.
+1. **Minute 0.** Préchauffer le four à **200 °C, chaleur tournante**. Mettre la bouilloire en marche.
+2. **Minute 2.** Huiler un plat allant au four (1 cuillère à soupe). Poser le cabillaud, saler, poivrer, ajouter 3 rondelles de citron par-dessus. Garder l'autre moitié du citron pour la sauce.
 3. **Minute 5.** Enfourner, **grille du milieu, 12 à 15 min** selon l'épaisseur.
-4. **Minute 6.** Sauce : dans un bol, tahini, jus du demi-citron, une pincée de
-   sel. Mélanger : ça se fige. Ajouter l'eau froide **cuillère par cuillère en
-   fouettant**, jusqu'à une texture de crème liquide.
-5. **Minute 10.** Couscous : dans un saladier, 180 g de couscous, 1 cuillère à
-   soupe d'huile d'olive, une pincée de sel, **220 ml d'eau bouillante**.
-   Couvrir d'une assiette, 7 min.
-6. **Minute 12.** Casserole d'eau salée sur **feu vif**. Quand elle bout, sugar
-   snaps **3 min, couvercle ouvert**. Égoutter.
-7. **Minute 20.** Vérifier le poisson : opaque, il s'effeuille. Le sortir.
-   Égrainer le couscous à la fourchette avec le reste d'huile d'olive.
+4. **Minute 6.** Sauce : dans un bol, tahini, jus du demi-citron, une pincée de sel. Mélanger : ça se fige. Ajouter l'eau froide **cuillère par cuillère en fouettant**, jusqu'à une texture de crème liquide.
+5. **Minute 10.** Couscous : dans un saladier, 180 g de couscous, 1 cuillère à soupe d'huile d'olive, une pincée de sel, **220 ml d'eau bouillante**. Couvrir d'une assiette, 7 min.
+6. **Minute 12.** Casserole d'eau salée sur **feu vif**. Quand elle bout, sugar snaps **3 min, couvercle ouvert**. Égoutter.
+7. **Minute 20.** Vérifier le poisson : opaque, il s'effeuille. Le sortir. Égrainer le couscous à la fourchette avec le reste d'huile d'olive.
 8. **Minute 25.** Servir, sauce tahini à part dans un bol.
 
 ## 🧒 Astuce enfant
 
-Sauce à part, pas sur le poisson : elle choisit. Les sugar snaps se mangent avec
-les doigts, ce qui aide beaucoup. Le poisson émietté sur le couscous passe
-souvent mieux qu'un pavé entier.
+Sauce à part, pas sur le poisson : elle choisit. Les sugar snaps se mangent avec les doigts, ce qui aide beaucoup. Le poisson émietté sur le couscous passe souvent mieux qu'un pavé entier.
 
 ## Timing
 
@@ -71,8 +57,7 @@ souvent mieux qu'un pavé entier.
 
 ## Make-ahead
 
-La sauce tahini se fait la veille et se garde 3 jours au frais. Elle épaissit au
-froid : la détendre avec une cuillère d'eau avant de servir.
+La sauce tahini se fait la veille et se garde 3 jours au frais. Elle épaissit au froid : la détendre avec une cuillère d'eau avant de servir.
 
 ---
 

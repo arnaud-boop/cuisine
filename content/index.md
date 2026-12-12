@@ -1,30 +1,27 @@
 ---
 title: Menu de la semaine
-date: 2026-12-05
+date: 2026-12-12
 ---
 
-# 🍽️ Semaine du 5 au 11 décembre 2026
+# 🍽️ Semaine du 12 au 18 décembre 2026
 
 3 personnes tous les soirs.
 
 | Jour | Plat | Temps |
 | --- | --- | --- |
-| **Sam 05** | [[recettes/cotes-porc-moutarde-patates-douces-brocoli\|Côtes de porc à la moutarde, patates douces rôties, brocoli]] | 40 min |
-| **Dim 06** | [[recettes/hachis-parmentier-melkefri-haricots\|Hachis parmentier melkefri, haricots verts]] | 1h10 |
-| **Lun 07** | [[recettes/orzo-poulet-citron-petits-pois\|Orzo au poulet, citron et petits pois]] | 36 min |
-| **Mar 08** | [[recettes/tacos-cabillaud-salsa-mais\|Tacos de cabillaud, salsa maïs-concombre-tomate]] | 25 min |
-| **Mer 09** | [[recettes/nouilles-dinde-cacahuete-courgettes\|Nouilles sautées à la dinde, sauce cacahuète, courgettes]] | 28 min |
-| **Jeu 10** | [[recettes/truite-lentilles-poireau\|Truite au four, lentilles au poireau, pain grillé]] | 30 min |
-| **Ven 11** | [[recettes/pizza-jambon-champignons\|Pizza maison jambon-champignons]] | 32 min |
+| **Sam 12** | [[recettes/truite-aneth-puree-patate-douce\|Truite au four à l'aneth, purée de patate douce, haricots verts]] | 46 min |
+| **Dim 13** | [[recettes/pseudo-bulgogi-soba\|Pseudo-bulgogi aux nouilles soba]] | 28 min |
+| **Lun 14** | [[recettes/filet-porc-couscous-chou-fleur\|Filet de porc en médaillons, couscous complet, chou-fleur]] | 28 min |
+| **Mar 15** | [[recettes/pates-thon-tomate-courgette\|Pâtes complètes au thon, tomate et courgette]] | 27 min |
+| **Mer 16** | [[recettes/lentilles-beluga-oeuf-mollet\|Lentilles beluga tièdes, œuf mollet]] | 35 min |
+| **Jeu 17** | [[recettes/dinde-tahini-petits-pois-riz\|Sauté de dinde aux petits pois, sauce tahini-citron, riz basmati]] | 34 min |
+| **Ven 18** | [[recettes/fiskekaker-orzo-brocoli-aneth\|Fiskekaker poêlées, orzo, brocoli, sauce à l'aneth]] | 23 min |
 
 ## ⚠️ Les étiquettes à lire cette semaine
 
-Chapelure, tortillas, pâte à pizza, jambon, bouillon en cube et crème végétale.
-Chercher *melk*, *myse*, *melkepulver* dans la liste d'ingrédients. Pour la crème
-végétale, prendre une *plantebasert matfløte* : certaines *fløte* en rayon sont du
-vrai lait.
+Fiskekaker, crème végétale et margarine. Chercher *melk*, *myse*, *melkepulver* dans la liste d'ingrédients. Pour la crème végétale, prendre une *plantebasert matfløte* : certaines *fløte* en rayon sont du vrai lait.
 
 ## Liens
 
-- [[courses|🛒 Liste de courses de la semaine]]
+- [[courses-2026-12-12|🛒 Liste de courses de la semaine]]
 - [[recettes/index|📖 Toutes les recettes]]

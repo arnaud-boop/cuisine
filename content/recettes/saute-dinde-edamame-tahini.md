@@ -10,6 +10,8 @@ temps: 30 min
 
 ⏱️ **30 min** · 🦃 Dinde · 🌾 Couscous complet · 🫛 Edamame · 👨‍👩‍👧 3 personnes
 
+Variante avec du riz et des petits pois : [[dinde-tahini-petits-pois-riz|Sauté de dinde aux petits pois, sauce tahini-citron, riz basmati]].
+
 ## ⚠️ À lire avant de commencer
 
 - **La sauce tahini se fige au contact du citron**, devient granuleuse, puis redevient lisse quand on ajoute l'eau chaude cuillère par cuillère en fouettant. C'est normal, ce n'est pas raté.

@@ -13,12 +13,9 @@ temps: 30 min
 ## ⚠️ À savoir
 
 - **Truite au four uniquement**, jamais à la poêle (odeurs).
-- La truite est cuite quand la chair est opaque et se sépare en lamelles, avec le
-  centre encore légèrement rosé. Au-delà de 12 min, elle sèche.
-- Les lentilles sont déjà cuites : 5 min pour les chauffer, pas plus, sinon elles
-  se défont en purée.
-- Le vinaigre se met **hors du feu**. C'est lui qui donne du relief aux lentilles :
-  elles doivent avoir un goût franc, pas fade.
+- La truite est cuite quand la chair est opaque et se sépare en lamelles, avec le centre encore légèrement rosé. Au-delà de 12 min, elle sèche.
+- Les lentilles sont déjà cuites : 5 min pour les chauffer, pas plus, sinon elles se défont en purée.
+- Le vinaigre se met **hors du feu**. C'est lui qui donne du relief aux lentilles : elles doivent avoir un goût franc, pas fade.
 
 ## Ingrédients
 
@@ -35,29 +32,19 @@ temps: 30 min
 ## Étapes
 
 1. **Minute 0.** Préchauffer le four à **200 °C, chaleur tournante**.
-2. **Minute 1.** Couper le vert foncé du poireau. Fendre le reste en deux dans la
-   longueur, le rincer sous l'eau en écartant les couches (la terre s'y loge),
-   puis l'émincer en demi-rondelles de 5 mm. Émincer l'échalote.
-3. **Minute 7.** Cookut sur **feu moyen, couvercle fermé**, 2 cuillères à soupe
-   d'huile. Poireau et échalote **6 min**, en remuant une fois. Ils doivent être
-   fondus et tendres, pas colorés.
-4. **Minute 8.** Huiler un plat allant au four. Poser la truite côté peau dessous,
-   saler, poivrer, un filet d'huile d'olive.
-5. **Minute 12.** Le four est chaud : truite sur la **grille du milieu, 10 à
-   12 min**.
-6. **Minute 13.** Égoutter et rincer les lentilles. Les ajouter au poireau avec
-   10 cl d'eau. **Feu moyen, couvercle ouvert, 5 min.**
-7. **Minute 18.** **Couper le feu.** Ajouter le vinaigre et 2 cuillères à soupe
-   d'huile d'olive, saler, poivrer. Goûter : le vinaigre doit se sentir.
+2. **Minute 1.** Couper le vert foncé du poireau. Fendre le reste en deux dans la longueur, le rincer sous l'eau en écartant les couches (la terre s'y loge), puis l'émincer en demi-rondelles de 5 mm. Émincer l'échalote.
+3. **Minute 7.** Cookut sur **feu moyen, couvercle fermé**, 2 cuillères à soupe d'huile. Poireau et échalote **6 min**, en remuant une fois. Ils doivent être fondus et tendres, pas colorés.
+4. **Minute 8.** Huiler un plat allant au four. Poser la truite côté peau dessous, saler, poivrer, un filet d'huile d'olive.
+5. **Minute 12.** Le four est chaud : truite sur la **grille du milieu, 10 à 12 min**.
+6. **Minute 13.** Égoutter et rincer les lentilles. Les ajouter au poireau avec 10 cl d'eau. **Feu moyen, couvercle ouvert, 5 min.**
+7. **Minute 18.** **Couper le feu.** Ajouter le vinaigre et 2 cuillères à soupe d'huile d'olive, saler, poivrer. Goûter : le vinaigre doit se sentir.
 8. **Minute 19.** Griller le pain.
 9. **Minute 23.** Sortir la truite.
-10. **Minute 25.** Servir : les lentilles dans l'assiette, la truite par-dessus, le
-    pain à côté.
+10. **Minute 25.** Servir : les lentilles dans l'assiette, la truite par-dessus, le pain à côté.
 
 ## 🧒 Astuce enfant
 
-Émietter sa truite sur une tranche de pain grillé, avec un filet d'huile d'olive.
-Les lentilles à part, en petite quantité, pour qu'elle goûte.
+Émietter sa truite sur une tranche de pain grillé, avec un filet d'huile d'olive. Les lentilles à part, en petite quantité, pour qu'elle goûte.
 
 ## Timing
 

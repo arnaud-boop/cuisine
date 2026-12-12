@@ -12,12 +12,9 @@ temps: 30 min
 
 ## ⚠️ À savoir
 
-- **Le poulet doit dorer, pas bouillir.** Une seule couche dans la Cookut, feu
-  vif, et on ne touche pas pendant les 2 premières minutes.
-- Ne pas saler les champignons au début : le sel leur fait rendre leur eau trop
-  vite et ils ne dorent plus.
-- La crème végétale se met en fin de cuisson et reste à **frémissement léger**,
-  jamais à gros bouillons, sinon elle tranche.
+- **Le poulet doit dorer, pas bouillir.** Une seule couche dans la Cookut, feu vif, et on ne touche pas pendant les 2 premières minutes.
+- Ne pas saler les champignons au début : le sel leur fait rendre leur eau trop vite et ils ne dorent plus.
+- La crème végétale se met en fin de cuisson et reste à **frémissement léger**, jamais à gros bouillons, sinon elle tranche.
 - Vérifier l'étiquette de la crème végétale (*plantebasert matfløte*).
 
 ## Ingrédients
@@ -34,32 +31,19 @@ temps: 30 min
 
 ## Étapes
 
-1. **Minute 0.** Grande casserole d'eau salée sur **feu vif, couvercle fermé**,
-   pour les nouilles.
-2. **Minute 1.** Couper le poulet en morceaux de 2 cm. Couper les champignons en
-   lamelles de 3 mm, la courgette en demi-rondelles de 5 mm, émincer l'oignon.
-3. **Minute 11.** Cookut sur **feu vif, couvercle ouvert**, 1 cuillère à soupe
-   d'huile. Poser le poulet en une couche, saler, **2 min sans toucher**, puis
-   remuer et cuire encore 3 min. Il doit être doré sur plusieurs faces. Le
-   sortir sur une assiette.
-4. **Minute 16.** Dans la même Cookut, **feu vif**, le reste de l'huile.
-   Champignons et oignon 5 min en remuant de temps en temps. L'eau des
-   champignons doit sortir puis s'évaporer, et ils doivent commencer à dorer.
-5. **Minute 19.** Mettre les nouilles dans l'eau bouillante, temps indiqué sur
-   le paquet (en général 4 à 5 min).
+1. **Minute 0.** Grande casserole d'eau salée sur **feu vif, couvercle fermé**, pour les nouilles.
+2. **Minute 1.** Couper le poulet en morceaux de 2 cm. Couper les champignons en lamelles de 3 mm, la courgette en demi-rondelles de 5 mm, émincer l'oignon.
+3. **Minute 11.** Cookut sur **feu vif, couvercle ouvert**, 1 cuillère à soupe d'huile. Poser le poulet en une couche, saler, **2 min sans toucher**, puis remuer et cuire encore 3 min. Il doit être doré sur plusieurs faces. Le sortir sur une assiette.
+4. **Minute 16.** Dans la même Cookut, **feu vif**, le reste de l'huile. Champignons et oignon 5 min en remuant de temps en temps. L'eau des champignons doit sortir puis s'évaporer, et ils doivent commencer à dorer.
+5. **Minute 19.** Mettre les nouilles dans l'eau bouillante, temps indiqué sur le paquet (en général 4 à 5 min).
 6. **Minute 21.** Ajouter la courgette dans la Cookut, **feu moyen**, 3 min.
-7. **Minute 24.** Remettre le poulet et son jus. Verser la crème végétale.
-   **Feu doux, couvercle ouvert, 3 min** : la sauce doit frémir légèrement et
-   napper le dos d'une cuillère. Saler, poivrer.
-8. **Minute 27.** Égoutter les nouilles. Les mélanger à la sauce ou servir la
-   sauce par-dessus. Persil ciselé.
+7. **Minute 24.** Remettre le poulet et son jus. Verser la crème végétale. **Feu doux, couvercle ouvert, 3 min** : la sauce doit frémir légèrement et napper le dos d'une cuillère. Saler, poivrer.
+8. **Minute 27.** Égoutter les nouilles. Les mélanger à la sauce ou servir la sauce par-dessus. Persil ciselé.
 9. **Minute 30.** Servir.
 
 ## 🧒 Astuce enfant
 
-Couper son poulet en petits morceaux et le mélanger aux nouilles avec un peu de
-sauce : la crème rend le poulet beaucoup plus acceptable que nature. Si les
-champignons la gênent, les mettre sur le côté de l'assiette.
+Couper son poulet en petits morceaux et le mélanger aux nouilles avec un peu de sauce : la crème rend le poulet beaucoup plus acceptable que nature. Si les champignons la gênent, les mettre sur le côté de l'assiette.
 
 ## Timing
 

@@ -12,12 +12,9 @@ temps: 25 min
 
 ## ⚠️ À savoir
 
-- Les **lentilles en conserve** sont ce qui fait tenir cette recette en 25 min.
-  Avec des lentilles sèches il faut compter 45 min, ce qui ne passe pas en semaine.
-- Une soupe de lentilles doit être épaisse, pas liquide. Si elle l'est trop,
-  laisser réduire 3 min de plus couvercle ouvert.
-- Le pain n'est pas un accompagnement décoratif : c'est lui qui rend le repas
-  rassasiant.
+- Les **lentilles en conserve** sont ce qui fait tenir cette recette en 25 min. Avec des lentilles sèches il faut compter 45 min, ce qui ne passe pas en semaine.
+- Une soupe de lentilles doit être épaisse, pas liquide. Si elle l'est trop, laisser réduire 3 min de plus couvercle ouvert.
+- Le pain n'est pas un accompagnement décoratif : c'est lui qui rend le repas rassasiant.
 
 ## Ingrédients
 
@@ -33,25 +30,17 @@ temps: 25 min
 
 ## Étapes
 
-1. **Minute 0.** Éplucher les carottes et les couper en rondelles de **5 mm**.
-   Fines elles cuisent en 12 min, épaisses elles en prennent 25. Émincer l'oignon.
-2. **Minute 7.** Cookut ou casserole sur **feu moyen, couvercle ouvert**, avec
-   l'huile d'olive. Faire revenir l'oignon et les carottes 4 min en remuant.
-3. **Minute 11.** Ajouter le cumin et la coriandre, remuer 30 secondes. Les épices
-   doivent chauffer dans le gras pour libérer leur parfum.
-4. **Minute 12.** Verser les tomates concassées et le bouillon. Monter sur **feu
-   vif** jusqu'à l'ébullition, puis baisser sur **feu moyen, couvercle fermé,
-   10 min**.
-5. **Minute 20.** Égoutter et rincer les lentilles, puis les ajouter. Laisser
-   4 min **couvercle ouvert**, le temps qu'elles chauffent. Elles sont déjà
-   cuites : les faire bouillir longtemps les ferait se défaire.
+1. **Minute 0.** Éplucher les carottes et les couper en rondelles de **5 mm**. Fines elles cuisent en 12 min, épaisses elles en prennent 25. Émincer l'oignon.
+2. **Minute 7.** Cookut ou casserole sur **feu moyen, couvercle ouvert**, avec l'huile d'olive. Faire revenir l'oignon et les carottes 4 min en remuant.
+3. **Minute 11.** Ajouter le cumin et la coriandre, remuer 30 secondes. Les épices doivent chauffer dans le gras pour libérer leur parfum.
+4. **Minute 12.** Verser les tomates concassées et le bouillon. Monter sur **feu vif** jusqu'à l'ébullition, puis baisser sur **feu moyen, couvercle fermé, 10 min**.
+5. **Minute 20.** Égoutter et rincer les lentilles, puis les ajouter. Laisser 4 min **couvercle ouvert**, le temps qu'elles chauffent. Elles sont déjà cuites : les faire bouillir longtemps les ferait se défaire.
 6. **Minute 22.** Griller le pain.
 7. **Minute 25.** Goûter, saler, servir avec le pain.
 
 ## 🧒 Astuce enfant
 
-Mixer la moitié de la soupe donne une texture veloutée qui passe souvent mieux
-qu'une soupe à morceaux. Servir son pain coupé en bâtonnets à tremper.
+Mixer la moitié de la soupe donne une texture veloutée qui passe souvent mieux qu'une soupe à morceaux. Servir son pain coupé en bâtonnets à tremper.
 
 ## Timing
 

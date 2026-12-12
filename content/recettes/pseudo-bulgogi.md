@@ -10,6 +10,8 @@ temps: 35 min
 
 ⏱️ **35 min** · 🥩 Boeuf haché · 🍝 Pâtes complètes · 🥕 Carotte et courgette · 👨‍👩‍👧 3 personnes
 
+Variante avec des nouilles soba et du concombre : [[pseudo-bulgogi-soba|Pseudo-bulgogi aux nouilles soba]].
+
 ## ⚠️ À lire avant de commencer
 
 - **Le boeuf doit être vraiment doré**, pas gris. C'est ce qui fait toute la différence sur ce plat. Feu vif, on ne remue pas pendant les 2 premières minutes.

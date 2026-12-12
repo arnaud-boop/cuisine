@@ -12,10 +12,8 @@ temps: 25 min
 
 ## ⚠️ À savoir
 
-- **Ne jamais presser les steaks avec la spatule pendant la cuisson** : tout le
-  jus part et ils deviennent secs.
-- Saler les steaks juste avant de les poser dans la poêle, pas avant : le sel
-  fait sortir l'eau de la viande.
+- **Ne jamais presser les steaks avec la spatule pendant la cuisson** : tout le jus part et ils deviennent secs.
+- Saler les steaks juste avant de les poser dans la poêle, pas avant : le sel fait sortir l'eau de la viande.
 - Le steak de l'enfant doit être **cuit à cœur** (viande hachée).
 - Les pains à burger contiennent souvent du lait. Lire l'étiquette.
 
@@ -27,34 +25,22 @@ temps: 25 min
 - 1 concombre (*agurk*)
 - 2 tomates (*tomater*)
 - 1 cuillère à soupe d'huile neutre pour la cuisson
-- 1 cuillère à soupe d'huile d'olive et 1 cuillère à soupe de vinaigre pour le
-  chou
+- 1 cuillère à soupe d'huile d'olive et 1 cuillère à soupe de vinaigre pour le chou
 - Sel, poivre
 - Ketchup et moutarde
 
 ## Étapes
 
-1. **Minute 0.** Diviser la viande en 3 boules : deux de 150 g pour les adultes,
-   une de 100 g pour l'enfant. Les aplatir en steaks de 1,5 cm d'épaisseur, un
-   peu plus larges que les pains (ils rétrécissent). Faire un léger creux au
-   centre avec le pouce : ça les empêche de gonfler en boule.
-2. **Minute 4.** Émincer le chou rouge **très finement** au couteau. Le mélanger
-   avec l'huile d'olive, le vinaigre et une pincée de sel. Couper le concombre
-   et les tomates en rondelles.
-3. **Minute 12.** Cookut sur **feu vif, couvercle ouvert**, huile neutre bien
-   chaude. Saler et poivrer les steaks, les poser. **3 min sans y toucher**,
-   retourner, **3 min** de l'autre côté pour les adultes. Le steak de l'enfant :
-   **4 min par face**.
-4. **Minute 19.** Sortir les steaks sur une assiette. Dans la même poêle, **feu
-   moyen**, poser les pains face coupée vers le bas, **1 min**, jusqu'à ce
-   qu'ils soient dorés.
+1. **Minute 0.** Diviser la viande en 3 boules : deux de 150 g pour les adultes, une de 100 g pour l'enfant. Les aplatir en steaks de 1,5 cm d'épaisseur, un peu plus larges que les pains (ils rétrécissent). Faire un léger creux au centre avec le pouce : ça les empêche de gonfler en boule.
+2. **Minute 4.** Émincer le chou rouge **très finement** au couteau. Le mélanger avec l'huile d'olive, le vinaigre et une pincée de sel. Couper le concombre et les tomates en rondelles.
+3. **Minute 12.** Cookut sur **feu vif, couvercle ouvert**, huile neutre bien chaude. Saler et poivrer les steaks, les poser. **3 min sans y toucher**, retourner, **3 min** de l'autre côté pour les adultes. Le steak de l'enfant : **4 min par face**.
+4. **Minute 19.** Sortir les steaks sur une assiette. Dans la même poêle, **feu moyen**, poser les pains face coupée vers le bas, **1 min**, jusqu'à ce qu'ils soient dorés.
 5. **Minute 21.** Tout poser sur la table : chacun monte son burger.
 6. **Minute 25.** Service.
 
 ## 🧒 Astuce enfant
 
-Un mini-burger avec un steak plus petit, et la laisser le composer elle-même.
-Le chou rouge et le concombre passent souvent mieux à côté que dans le pain.
+Un mini-burger avec un steak plus petit, et la laisser le composer elle-même. Le chou rouge et le concombre passent souvent mieux à côté que dans le pain.
 
 ## Timing
 
@@ -69,8 +55,7 @@ Le chou rouge et le concombre passent souvent mieux à côté que dans le pain.
 
 ## Make-ahead
 
-Les steaks se façonnent le matin et se gardent au frais entre deux feuilles de
-papier cuisson. Le chou rouge assaisonné tient aussi très bien quelques heures.
+Les steaks se façonnent le matin et se gardent au frais entre deux feuilles de papier cuisson. Le chou rouge assaisonné tient aussi très bien quelques heures.
 
 ---
 

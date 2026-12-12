@@ -10,6 +10,8 @@ temps: 30 min
 
 ⏱️ **30 min** · 🐟 Fiskekake · 🍝 Pâtes complètes · 🫛 Petits pois · 👨‍👩‍👧 3 personnes
 
+Autre façon de servir les fiskekaker : [[fiskekaker-orzo-brocoli-aneth|Fiskekaker poêlées, orzo, brocoli, sauce crème végétale à l'aneth]].
+
 ## ⚠️ À lire avant de commencer
 
 - **Vérifier l'étiquette des fiskekaker.** Beaucoup de marques norvégiennes contiennent du lait ou de la poudre de lait. Chercher la mention melkefri ou lire la liste d'ingrédients en magasin. Repli si rien ne convient : des filets de cabillaud coupés en morceaux et poêlés.

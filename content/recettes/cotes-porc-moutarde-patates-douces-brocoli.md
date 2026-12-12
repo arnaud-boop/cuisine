@@ -13,12 +13,9 @@ temps: 40 min
 ## ⚠️ À savoir
 
 - **Les côtes de 2 cm cuisent 8 min au total**, pas plus. Au-delà, elles sèchent.
-- Entailler le gras du bord tous les 2 cm : sinon la côte se recourbe dans la
-  poêle et ne dore qu'au milieu.
-- Patates douces en **une seule couche** sur la plaque. Entassées, elles cuisent
-  à la vapeur et restent molles.
-- La sauce à la moutarde frémit doucement, elle ne bout jamais à gros bouillons :
-  la moutarde devient amère et la crème végétale tranche.
+- Entailler le gras du bord tous les 2 cm : sinon la côte se recourbe dans la poêle et ne dore qu'au milieu.
+- Patates douces en **une seule couche** sur la plaque. Entassées, elles cuisent à la vapeur et restent molles.
+- La sauce à la moutarde frémit doucement, elle ne bout jamais à gros bouillons : la moutarde devient amère et la crème végétale tranche.
 
 ## Ingrédients
 
@@ -34,38 +31,23 @@ temps: 40 min
 
 ## Étapes
 
-1. **Minute 0.** Préchauffer le four à **220 °C, chaleur tournante**. Sortir les
-   côtes du frigo.
-2. **Minute 1.** Éplucher les patates douces et les couper en cubes de **2 cm**.
-   Les mélanger avec l'huile d'olive et du sel.
-3. **Minute 12.** Les étaler sur une plaque recouverte de papier cuisson, en une
-   seule couche. Enfourner sur la **grille du milieu, 25 min**.
-4. **Minute 13.** Détailler les brocolis en fleurettes de 4 cm. Mettre une grande
-   casserole d'eau salée sur **feu vif, couvercle fermé**.
-5. **Minute 20.** Sécher les côtes avec du papier absorbant. Entailler le gras du
-   bord tous les 2 cm. Saler, poivrer.
+1. **Minute 0.** Préchauffer le four à **220 °C, chaleur tournante**. Sortir les côtes du frigo.
+2. **Minute 1.** Éplucher les patates douces et les couper en cubes de **2 cm**. Les mélanger avec l'huile d'olive et du sel.
+3. **Minute 12.** Les étaler sur une plaque recouverte de papier cuisson, en une seule couche. Enfourner sur la **grille du milieu, 25 min**.
+4. **Minute 13.** Détailler les brocolis en fleurettes de 4 cm. Mettre une grande casserole d'eau salée sur **feu vif, couvercle fermé**.
+5. **Minute 20.** Sécher les côtes avec du papier absorbant. Entailler le gras du bord tous les 2 cm. Saler, poivrer.
 6. **Minute 24.** Retourner les patates douces.
-7. **Minute 25.** Cookut sur **feu vif, couvercle ouvert**, huile neutre bien
-   chaude. Poser les côtes, **4 min sans y toucher**, puis les retourner, passer
-   sur **feu moyen, 4 min**. Elles sont cuites quand elles sont fermes mais
-   souples sous le doigt, et que le jus qui perle est clair.
+7. **Minute 25.** Cookut sur **feu vif, couvercle ouvert**, huile neutre bien chaude. Poser les côtes, **4 min sans y toucher**, puis les retourner, passer sur **feu moyen, 4 min**. Elles sont cuites quand elles sont fermes mais souples sous le doigt, et que le jus qui perle est clair.
 8. **Minute 28.** L'eau bout : brocoli **6 min, couvercle ouvert**. Égoutter.
-9. **Minute 33.** Sortir les côtes sur une assiette, les couvrir d'une assiette
-   retournée.
-10. **Minute 33.** Dans la Cookut sur **feu moyen**, verser 10 cl d'eau et gratter
-    le fond à la spatule 1 min. Ajouter la moutarde et la crème végétale,
-    **frémissement léger 2 min**, jusqu'à ce que la sauce nappe le dos d'une
-    cuillère.
-11. **Minute 36.** Sortir les patates douces : dorées sur les arêtes, tendres à
-    la pointe du couteau.
+9. **Minute 33.** Sortir les côtes sur une assiette, les couvrir d'une assiette retournée.
+10. **Minute 33.** Dans la Cookut sur **feu moyen**, verser 10 cl d'eau et gratter le fond à la spatule 1 min. Ajouter la moutarde et la crème végétale, **frémissement léger 2 min**, jusqu'à ce que la sauce nappe le dos d'une cuillère.
+11. **Minute 36.** Sortir les patates douces : dorées sur les arêtes, tendres à la pointe du couteau.
 12. **Minute 37.** Remettre les côtes et leur jus dans la sauce, 1 min.
 13. **Minute 40.** Servir.
 
 ## 🧒 Astuce enfant
 
-Couper sa côte en petits morceaux et servir la sauce à part : la moutarde peut
-être trop forte pour elle. Les patates douces rôties sont sucrées et passent en
-général très bien.
+Couper sa côte en petits morceaux et servir la sauce à part : la moutarde peut être trop forte pour elle. Les patates douces rôties sont sucrées et passent en général très bien.
 
 ## Timing
 

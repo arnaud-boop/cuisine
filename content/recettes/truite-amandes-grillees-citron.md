@@ -10,6 +10,8 @@ temps: 40 min
 
 ⏱️ **40 min** · 🐟 Truite · 🍠 Purée de patate douce · 🫛 Haricots verts · 👨‍👩‍👧 3 personnes
 
+Version plus simple, sans les amandes : [[truite-aneth-puree-patate-douce|Truite au four à l'aneth, purée de patate douce, haricots verts]].
+
 ## ⚠️ À lire avant de commencer
 
 - **Une précision technique que je dois corriger.** Le vrai beurre noisette brunit grâce aux protéines du lait. La margarine melkefri n'en contient pas : elle ne fera jamais de noisette, elle fondra et c'est tout. La solution ici est de **griller les amandes dans la margarine** : ce sont elles qui apportent le goût torréfié qu'on cherche. Le résultat est excellent, mais ce n'est pas un beurre noisette et je ne vais pas prétendre le contraire.

@@ -9,6 +9,13 @@ La barre de recherche en haut à gauche cherche dans le contenu entier des fiche
 
 ## 📖 Fiches complètes
 
+### Semaine du 12/12/2026
+
+- [[truite-aneth-puree-patate-douce|Truite au four à l'aneth, purée de patate douce, haricots verts]] (poisson, four, 46 min, week-end)
+- [[pseudo-bulgogi-soba|Pseudo-bulgogi aux nouilles soba]] (boeuf, poêle, 28 min)
+- [[dinde-tahini-petits-pois-riz|Sauté de dinde aux petits pois, sauce tahini-citron, riz basmati]] (dinde, poêle, 34 min)
+- [[fiskekaker-orzo-brocoli-aneth|Fiskekaker poêlées, orzo, brocoli, sauce crème végétale à l'aneth]] (poisson, poêle, 23 min)
+
 ### Semaine du 05/12/2026
 
 - [[cotes-porc-moutarde-patates-douces-brocoli|Côtes de porc à la moutarde, patates douces rôties, brocoli]] (porc, poêle et four, 40 min)
@@ -36,7 +43,7 @@ La barre de recherche en haut à gauche cherche dans le contenu entier des fiche
 - [[pates-pesto-brocoli-jambon|Pâtes complètes au pesto de brocoli, dés de jambon]] (jambon, casserole, 20 min)
 - [[riz-saute-oeufs-mais|Riz sauté aux œufs, maïs et petits pois]] (oeuf, poêle, 25 min)
 - [[soupe-lentilles-carottes-tomates|Soupe-repas de lentilles, carottes et tomates, pain grillé]] (végétarien, casserole, 25 min)
-- [[filet-porc-couscous-chou-fleur|Filet de porc en médaillons, couscous complet, chou-fleur]] (porc, poêle, 25 min)
+- [[filet-porc-couscous-chou-fleur|Filet de porc en médaillons, couscous complet, chou-fleur]] (porc, poêle, 28 min)
 - [[pizza-maison-champignons|Pizza maison aux champignons]] (végétarien, four, 25 min)
 
 ### Semaine du 14/11/2026
@@ -60,7 +67,7 @@ La barre de recherche en haut à gauche cherche dans le contenu entier des fiche
 
 ### Du 25/10 au 29/10/2026
 
-- [[pates-thon-tomate-courgette|Pâtes au thon, tomate et courgette]] (poisson, poêle, 25 min)
+- [[pates-thon-tomate-courgette|Pâtes complètes au thon, tomate et courgette]] (poisson, poêle, 27 min)
 - [[porc-couscous-carottes|Filet de porc poêlé, couscous, carottes glacées]] (porc, poêle, 32 min)
 - [[steaks-haches-pommes-de-terre|Steaks hachés, pommes de terre, haricots verts]] (boeuf, poêle, 30 min)
 
@@ -159,6 +166,18 @@ Ces dîners ont été mangés avant que les contraintes actuelles ne soient fix�
 
 ## 🗓️ Historique des dîners
 
+### Semaine du 12/12/2026 au 18/12/2026
+
+| Jour | Plat | Protéine | Féculent | Légume | Base |
+|---|---|---|---|---|---|
+| Sam 12/12 | Truite au four à l'aneth, purée de patate douce, haricots verts | Truite | Patate douce | Haricots verts | Aneth-citron |
+| Dim 13/12 | Pseudo-bulgogi aux nouilles soba | Bœuf haché | Nouilles soba | Carotte, concombre | Soja-sésame |
+| Lun 14/12 | Filet de porc en médaillons, couscous complet, chou-fleur | Porc | Couscous complet | Chou-fleur | Moutarde |
+| Mar 15/12 | Pâtes complètes au thon, tomate et courgette | Thon | Pâtes complètes | Courgette | Tomate |
+| Mer 16/12 | Lentilles beluga tièdes, œuf mollet | Lentilles, œuf | Pain complet | Échalote | Moutarde à l'ancienne |
+| Jeu 17/12 | Sauté de dinde aux petits pois, sauce tahini-citron, riz basmati | Dinde | Riz | Petits pois | Tahini-citron |
+| Ven 18/12 | Fiskekaker poêlées, orzo, brocoli, sauce à l'aneth | Fiskekaker | Orzo | Brocoli | Crème végétale-aneth |
+
 ### Semaine du 05/12/2026 au 11/12/2026
 
 | Jour | Plat | Protéine | Féculent | Légume | Base |
@@ -168,7 +187,7 @@ Ces dîners ont été mangés avant que les contraintes actuelles ne soient fix�
 | Lun 07/12 | Orzo au poulet, citron et petits pois | Poulet | Orzo | Petits pois | Citron, bouillon |
 | Mar 08/12 | Tacos de cabillaud, salsa maïs-concombre-tomate | Cabillaud | Tortillas de blé | Maïs, concombre, tomates | Épices, mayonnaise-paprika |
 | Mer 09/12 | Nouilles sautées à la dinde, sauce cacahuète, courgettes | Dinde | Nouilles aux œufs | Courgettes | Cacahuète-soja |
-| Jeu 10/12 | Truite au four, lentilles au poireau, pain grillé | Truite | Lentilles et pain complet | Poireau | Vinaigrette |
+| Jeu 10/12 | Sushis (la truite aux lentilles prévue n'a pas été cuisinée) | Poisson | Riz | | Soja |
 | Ven 11/12 | Pizza maison jambon-champignons | Jambon | Pâte à pizza | Champignons | Tomate |
 
 ### Semaine du 28/11/2026 au 04/12/2026
