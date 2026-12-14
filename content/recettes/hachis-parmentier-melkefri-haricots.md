@@ -10,6 +10,8 @@ temps: 1h10
 
 ⏱️ **1h10** · 🥩 Bœuf haché · 🥔 Purée · 🥕 Carottes et haricots verts · 👨‍👩‍👧 3 personnes
 
+Version au canard confit : [[parmentier-canard-haricots-verts|Parmentier de canard, haricots verts]].
+
 **Variante avec purée de pommes de terre seules et haricots verts.** La version d'octobre, avec une purée pommes de terre et patate douce, est ici : [[hachis-parmentier-melkefri|Hachis parmentier melkefri, purée pomme de terre et patate douce]].
 
 ## ⚠️ À savoir

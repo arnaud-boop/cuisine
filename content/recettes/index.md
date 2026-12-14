@@ -9,6 +9,15 @@ La barre de recherche en haut à gauche cherche dans le contenu entier des fiche
 
 ## 📖 Fiches complètes
 
+### Fêtes, du 25 au 28/12/2026
+
+- [[veloute-potimarron-saint-jacques|Velouté de potimarron à la crème, croûtons et noix de Saint-Jacques poêlées]] (saint-jacques, casserole et poêle, 60 min)
+- [[quiche-lorraine-celeri-remoulade|Quiche lorraine et céleri rémoulade]] (lardons et œufs, four, 2h dont 45 min de travail)
+- [[blanquette-veau-ancienne|Blanquette de veau à l'ancienne, jardinière et riz]] (veau, mijoté, 3h25 dont 1h de travail)
+- [[cake-thon-olives-concombre|Cake salé au thon et aux olives, concombre à la ciboulette]] (thon, four, 1h25 la veille)
+- [[parmentier-canard-haricots-verts|Parmentier de canard, haricots verts]] (canard, four, 1h50 dont 55 min de travail)
+- [[casse-croutes-rillettes-canard|Casse-croûtes : jambon-cornichons et rillettes de canard maison]] (jambon et canard, sans cuisson, 15 min)
+
 ### Semaine du 12/12/2026
 
 - [[truite-aneth-puree-patate-douce|Truite au four à l'aneth, purée de patate douce, haricots verts]] (poisson, four, 46 min, week-end)
@@ -165,6 +174,17 @@ Ces dîners ont été mangés avant que les contraintes actuelles ne soient fix�
 | Carbonnade à la bière | Alcool exclu, y compris en cuisson |
 
 ## 🗓️ Historique des dîners
+
+### Fêtes, du 25/12 au 28/12/2026
+
+| Jour | Plat | Protéine | Féculent | Légume | Base |
+|---|---|---|---|---|---|
+| Ven 25/12 | Velouté de potimarron, croûtons et noix de Saint-Jacques | Saint-Jacques | Pain | Potimarron | Crème végétale |
+| Sam 26/12 (midi) | Quiche lorraine, céleri rémoulade | Lardons, œufs | Pâte brisée | Céleri-rave | Crème végétale, mayonnaise |
+| Sam 26/12 | Blanquette de veau à l'ancienne, jardinière et riz | Veau | Riz | Carottes, champignons, petits pois | Crème végétale, citron |
+| Dim 27/12 (midi) | Cake salé au thon et aux olives, concombre | Thon | Cake | Concombre | Vinaigrette |
+| Dim 27/12 | Parmentier de canard, haricots verts | Canard | Pommes de terre | Haricots verts | Graisse de canard |
+| Lun 28/12 (midi) | Casse-croûtes jambon et rillettes de canard | Jambon, canard | Baguette | Cornichons | Moutarde |
 
 ### Semaine du 12/12/2026 au 18/12/2026
 

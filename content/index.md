@@ -25,3 +25,4 @@ Fiskekaker, crème végétale et margarine. Chercher *melk*, *myse*, *melkepulve
 
 - [[courses-2026-12-12|🛒 Liste de courses de la semaine]]
 - [[recettes/index|📖 Toutes les recettes]]
+- [[fetes-2026|🎄 Menus des fêtes, du 25 au 28 décembre]]
