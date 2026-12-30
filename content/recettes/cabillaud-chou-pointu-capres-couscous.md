@@ -42,6 +42,12 @@ Le chou dore d'abord à la poêle, ce qui le rend doux et presque sucré. Le poi
 - 220 ml d'eau bouillante
 - 1 c. à soupe d'huile d'olive, 1/2 c. à café de sel
 
+## 🔁 Si tu ne trouves pas
+
+- **Chou pointu** : 500 g de chou blanc (*hvitkål*), en lanières de 5 mm. Après avoir versé le bouillon, le cuire 4 minutes à couvert avant de poser le poisson. Le plat prend alors 38 minutes.
+- **Câpres** : 40 g d'olives vertes, hachées.
+- **Aneth** : persil.
+
 ## Étapes
 
 1. **Minute 0.** Allumer la bouilloire. Sécher le poisson, le saler des deux côtés, le laisser sur une assiette. Couper le chou en lanières de 1 cm (enlever le trognon) et émincer l'oignon.

@@ -41,6 +41,11 @@ Des lanières de bœuf saisies très vite, dans une sauce crémeuse à la tomate
 - 150 ml de crème végétale (*plantebasert matfløte*)
 - 1 c. à café de jus de citron
 
+## 🔁 Si tu ne trouves pas
+
+- **Bœuf en lanières** : 400 g de porc en tranches fines (*svin ytrefilet tynnskåret*), coupé en lanières. Même cuisson à la poêle, puis **2 minutes** dans la sauce au lieu de 1 : le porc ne doit plus être rose.
+- **Crème végétale** : 150 ml d'*iMat fraiche*, ajoutée de la même façon.
+
 ## Étapes
 
 1. **Minute 0.** Remplir et allumer la bouilloire. Émincer l'oignon, couper les champignons en tranches de 5 mm et le brocoli en fleurettes de 4 cm.

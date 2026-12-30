@@ -35,6 +35,10 @@ La moitié de la butternut s'écrase et devient la sauce, l'autre moitié reste 
 - 1 c. à soupe d'huile d'olive, à la fin
 - Sel, poivre
 
+## 🔁 Si tu ne trouves pas
+
+- **Butternut** : 400 g de patate douce (*søtpotet*), épluchée, en dés de 1 cm. Compter 15 minutes au lieu de 12. Le plat prend alors 40 minutes.
+
 ## Étapes
 
 1. **Minute 0.** Allumer la bouilloire. Cookut sur **feu moyen, couvercle ouvert**, avec 1 c. à soupe d'huile : elle chauffe pendant qu'on coupe le jambon en lanières de 1 cm, aux ciseaux. Ajouter le jambon, **4 minutes** en remuant : il se rétracte et devient croustillant. Pendant ce temps, émincer l'oignon.

@@ -47,6 +47,12 @@ Un bœuf fondant dans une sauce rouge et douce, où les oignons ont disparu. Le 
 - 200 g de riz basmati
 - 300 ml d'eau, 1/2 c. à café de sel
 
+## 🔁 Si tu ne trouves pas
+
+- **Høyrygg ou grytekjøtt** : un morceau de *bankekjøtt*, coupé en cubes de 3,5 cm. Même cuisson, un peu plus maigre.
+- **Chou rouge** : chou blanc (*hvitkål*), préparé pareil.
+- **Carvi** : 1/4 de c. à café de cumin, ou rien.
+
 ## Étapes
 
 1. **0 h 00.** Couper la viande en cubes de 3,5 cm, bien la sécher avec du papier absorbant, saler, poivrer. Émincer les oignons.

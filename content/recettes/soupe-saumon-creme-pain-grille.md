@@ -40,6 +40,13 @@ Une soupe-repas crémeuse, avec un peu de vinaigre et de sucre à la fin, comme 
 - 1/2 c. à café de sel
 - 6 tranches de pain complet (*grovbrød*)
 
+## 🔁 Si tu ne trouves pas
+
+- **Céleri-rave** : 200 g de panais (*pastinakk*), en dés de 1 cm. Même cuisson, goût plus sucré : mettre 1 c. à café de sucre au lieu de 2.
+- **Bouillon de poisson** : bouillon de légumes (*grønnsaksbuljong*).
+- **Crème végétale** : un pot d'*iMat fraiche* (200 ml), ajouté de la même façon.
+- **Ciboulette ou aneth** : persil.
+
 ## Étapes
 
 1. **Minute 0.** Allumer la bouilloire. Éplucher le céleri-rave et le couper en dés de 1 cm.

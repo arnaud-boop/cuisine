@@ -41,6 +41,12 @@ Le plaisir d'une saucisse-purée avec sa sauce, un soir de semaine. Les haricots
 - 300 g de haricots verts surgelés (*aspargesbønner*)
 - Sel, poivre
 
+## 🔁 Si tu ne trouves pas
+
+- **Saucisses crues** : wienerpølser, étiquette à lire. Les cuire à part, **7 minutes** dans l'eau frémissante, jamais à gros bouillons. Pour la sauce, commencer à l'étape 3 avec 20 g de margarine melkefri, et dorer les échalotes 8 minutes au lieu de 5.
+- **Haricots blancs** : 2 boîtes de pois chiches (*kikerter*), écrasés plus longtemps, avec un peu plus de bouillon.
+- **Échalotes** : 1 gros oignon jaune, 8 minutes au lieu de 5.
+
 ## Étapes
 
 1. **Minute 0.** Allumer la bouilloire. Cookut sur **feu moyen, couvercle ouvert**, huile, saucisses : **13 minutes**, en les tournant toutes les 3 minutes, jusqu'à ce qu'elles soient brunes de tous les côtés.

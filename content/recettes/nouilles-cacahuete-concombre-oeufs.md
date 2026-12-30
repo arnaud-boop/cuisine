@@ -42,6 +42,13 @@ Des nouilles tièdes dans une sauce cacahuète et sésame, salée, douce et un p
 - 1 c. à soupe de graines de sésame
 - Coriandre et piment pour les adultes
 
+## 🔁 Si tu ne trouves pas
+
+- **Edamame écossés** : 200 g de petits pois surgelés (*erter*), ajoutés 3 minutes avant la fin des nouilles.
+- **Nouilles aux œufs** : 250 g de spaghetti, le temps du paquet. Compter 5 minutes de plus.
+- **Vinaigre de riz** : 1 c. à soupe et demie de jus de citron.
+- **Huile de sésame** : le double de graines de sésame, dorées 2 minutes dans une poêle sèche.
+
 ## Étapes
 
 1. **Minute 0.** Allumer la bouilloire pleine. Dès qu'elle a bouilli, verser l'eau dans une grande casserole, compléter à 2 litres, **feu vif, couvercle fermé**.

@@ -18,7 +18,7 @@ Du poulet et des courgettes dans une sauce au cumin et aux olives, sous une cro�
 - **La garniture doit être bouillante quand on pose la pâte.** Le dessous de la croûte commence à cuire tout de suite. Sur une garniture tiède, il reste pâteux.
 - **La sauce doit napper la cuillère** avant d'aller au four. Trop liquide, elle remonte et détrempe la croûte.
 - **Bien égoutter le maïs**, sinon la pâte coule.
-- **Haut de cuisse plutôt que blanc** : il reste moelleux au four. Avec du blanc : le dorer 3 minutes d'un seul côté, et ne le remettre dans la sauce qu'au moment de verser dans le plat.
+- **Haut de cuisse plutôt que blanc** : il reste moelleux au four.
 - **Étiquette** : bouillon.
 
 ## Ingrédients
@@ -44,6 +44,10 @@ Du poulet et des courgettes dans une sauce au cumin et aux olives, sous une cro�
 - 150 g de farine
 - 1 c. à café et demie de levure chimique (*bakepulver*)
 - 1/2 c. à café de sel, 1 c. à café de sucre
+
+## 🔁 Si tu ne trouves pas
+
+- **Hauts de cuisse** (*kylling lårfilet*) : 600 g de blanc de poulet (*kyllingbryst*). Le dorer 3 minutes d'un seul côté, et ne le remettre dans la sauce qu'au moment de verser dans le plat.
 
 ## Étapes
 
