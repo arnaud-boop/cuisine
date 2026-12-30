@@ -3,7 +3,7 @@
 
     python3 generateur/verifier.py
 """
-import collections, html, html.parser, pathlib, re, sys
+import collections, datetime, html, html.parser, json, pathlib, re, sys
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 S, C = RACINE / "_site", RACINE / "content"
@@ -77,10 +77,10 @@ if publiees != attendues:
     fautes.append(f"fiches en trop ou absentes : {sorted(publiees ^ attendues)}")
 
 # 2. Aucun mot perdu ni ajouté, numéros d'étape compris
-RENOMMES = {"Astuce enfant": "Pour l'enfant", "Make-ahead": "À l'avance", "Timing": "Déroulé minute par minute"}
+RENOMMES = {"Make-ahead": "À l'avance", "Timing": "Déroulé"}
 for nom in sorted(attendues & publiees):
     corps = fiches[pathlib.Path(nom).stem].split("---\n", 2)[2]
-    corps = re.sub(r"^⭐ \[Mettre en favori\].*$", "", corps, flags=re.M)
+    corps = re.sub(r"^⭐ \[Mettre en favori\].*$|^\| Minute \| Action \|$", "", corps, flags=re.M)
     for avant, apres in RENOMMES.items():
         corps = re.sub(rf"^(## \W*){avant}$", rf"\1{apres}", corps, flags=re.M)
     voulu = mots(sans_balisage(corps) + " " + titre(fiches[pathlib.Path(nom).stem]) + " Ingrédients Étapes")  # le titre et les deux raccourcis
@@ -116,7 +116,7 @@ for p in pages.values():
 
 # 4. Aucun brouillon, numéro de téléphone, tiret cadratin ni reste de Markdown dans ce qui part en ligne
 for f in S.rglob("*"):
-    if f.suffix not in (".html", ".js", ".css"):
+    if f.suffix not in (".html", ".js", ".css", ".json"):
         continue
     t = html.unescape(f.read_text(encoding="utf-8"))
     for s, brut in brouillons.items():
@@ -127,7 +127,45 @@ for f in S.rglob("*"):
     if f.suffix == ".html" and re.search(r"\*\*|\[\[|\]\]|- \[", t):
         fautes.append(f"{f.name} : Markdown non traduit")
 
-# 5. Règle de la maison
+# 5. semaine.json, lu par Tavla : les mêmes repas que les menus publiés, et des fiches entières
+def textes(x):
+    """Tous les textes et toutes les minutes d'un morceau de semaine.json."""
+    if isinstance(x, list):
+        return " ".join(map(textes, x))
+    if not isinstance(x, dict):
+        return ""
+    minute = x.get("minute", "") if x.get("minute") is not None else x.get("moment", "")
+    seul = x["texte"] if isinstance(x.get("texte"), str) else ""
+    return f'{x.get("titre", "")} {minute} {seul} ' + " ".join(textes(v) for v in x.values() if isinstance(v, (dict, list)))
+
+
+semaine = json.loads((S / "semaine.json").read_text(encoding="utf-8"))
+repas = [r for p in semaine["periodes"] for r in p["repas"]]
+menus = [t.read_text(encoding="utf-8") for t in C.glob("*.md") if f"{t.stem}.html" in pages and "http-equiv" not in (S / f"{t.stem}.html").read_text(encoding="utf-8")]
+rangees = [l for t in menus for l in re.findall(r"^\| \*\*(.+)$", t, re.M)]
+if len(repas) != len(rangees):
+    fautes.append(f"semaine.json : {len(repas)} repas au lieu de {len(rangees)}")
+for r in repas:
+    jour = datetime.date.fromisoformat(r["date"])
+    debut = f'{"Lun Mar Mer Jeu Ven Sam Dim".split()[jour.weekday()]} {jour.day}'
+    if not any(re.match(rf"{debut}\b|{debut}er", l) and (not r["slug"] or r["slug"] in l) and (r["moment"] == "midi") == bool(re.search("Déjeuner|midi\\)", l.split("[[")[0])) for l in rangees):
+        fautes.append(f"semaine.json : aucun menu n'a ce repas, {r['date']} {r['moment']} {r['titre']}")
+    if not set(filter(None, [r["slug"], *r["autres_fiches"]])) <= set(semaine["fiches"]):
+        fautes.append(f"semaine.json : il manque la fiche de {r['titre']}")
+for slug, f in semaine["fiches"].items():
+    corps = re.sub(r"^⭐ \[Mettre en favori\].*$|^\| Minute \| Action \|$|^## \W*(Ingrédients|Mise en place|Étapes|Astuce enfant|Timing)$", "", fiches[slug].split("---\n", 2)[2], flags=re.M)
+    corps = re.sub(r"^\d+\. (\*\*Minutes?)?|Make-ahead", lambda m: "À l'avance" if m[0] == "Make-ahead" else "", corps, flags=re.M)
+    voulu, vu = mots(sans_balisage(corps) + " " + titre(fiches[slug])), mots(textes(f))
+    if voulu != vu:
+        fautes.append(f"semaine.json, {slug} : perdu {dict(voulu - vu)}, ajouté {dict(vu - voulu)}")
+    if re.search(r"\*|\[\[|\]\(|<\w", textes(f)):
+        fautes.append(f"semaine.json, {slug} : Markdown ou HTML non traduit")
+# Tant que Tavla lit encore index.md : la date de l'en-tête est le premier jour, et les colonnes sont Jour, Plat, Temps
+accueil = (C / "index.md").read_text(encoding="utf-8")
+if "| Jour | Plat | Temps |" not in accueil or re.search(r"^date: (.+)$", accueil, re.M)[1] not in [p["debut"] for p in semaine["periodes"]]:
+    print("Attention : Tavla lira mal ce menu. Il faut les colonnes Jour, Plat, Temps, et comme date le premier jour du menu.")
+
+# 6. Règle de la maison
 for f in C.rglob("*.md"):
     if re.search(r"avec (la|leur) peau", f.read_text(encoding="utf-8"), re.I):
         fautes.append(f"{f.name} : pommes de terre avec la peau ?")

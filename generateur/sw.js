@@ -16,6 +16,7 @@ addEventListener("fetch", e => {
 let lent = 0; // heure du dernier retard : pendant 10 secondes, les fichiers suivants n'attendent plus
 async function repondre(demande) {
   const c = await caches.open("cuisine"), copie = await c.match(cle(demande.url));
+  if (copie && demande.destination === "font") return copie; // les polices ne changent pas
   let recu = false;
   const reseau = fetch(demande).then(r => {
     recu = true; lent = 0;

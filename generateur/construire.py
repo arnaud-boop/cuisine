@@ -6,7 +6,7 @@
 Sont publiés : le menu (index.md), les pages que son paragraphe "Liens" cite, et
 toutes les fiches sans "draft: true". Une anomalie arrête tout, avec un message.
 """
-import datetime, hashlib, html, json, pathlib, re, shutil, sys, unicodedata
+import datetime, hashlib, html, json, pathlib, re, shutil, sys, unicodedata, zoneinfo
 
 ICI = pathlib.Path(__file__).resolve().parent
 CONTENU, SORTIE = ICI.parent / "content", ICI.parent / "_site"
@@ -20,7 +20,14 @@ FAMILLES = [  # l'ordre compte : la première qui correspond gagne
     ("sans-viande", "Sans viande", "oeuf lentille pois legume fromage tofu haricot"),
 ]
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
-TITRES = {"Astuce enfant": "Pour l'enfant", "Make-ahead": "À l'avance", "Timing": "Déroulé minute par minute"}
+TITRES = {"Make-ahead": "À l'avance", "Timing": "Déroulé"}
+ICONES = {  # le trait de Tavla ; "courses" est la sienne
+    "menu": '<rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>',
+    "courses": '<path d="M5 8.5h14l-1.3 11.5H6.3L5 8.5z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/>',
+    "recettes": '<path d="M12 6.5C10 5 7 4.5 4 5v13.5c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5zM12 6.5V20"/>',
+}
+POLICES = ["polices/TIDUI-Regular.woff2", "polices/TIDUI-SemiBold.woff2"]
+UNITES = re.compile(r"(\d) (?=(?:°C|h|min|minutes?|heures?|secondes?|mm|cm|kg|g|dl|cl|ml|l|%|personnes)(?!\w))")
 VERSION = hashlib.sha1((ICI / "style.css").read_bytes() + (ICI / "site.js").read_bytes()).hexdigest()[:8]
 ERREURS, FICHES, ADRESSES = [], {}, {}
 
@@ -35,6 +42,15 @@ def simple(t):
 
 def sans_emoji(t):
     return re.sub(r"^\W+", "", t).strip()
+
+
+def sans_images(t):
+    return re.sub("[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]+ ?", "", t)
+
+
+def sans_favori(corps):
+    """L'ancien lien WhatsApp "Mettre en favori" n'est pas repris."""
+    return re.sub(r"^⭐ \[Mettre en favori\].*$", "", corps, flags=re.M)
 
 
 def lire(chemin):
@@ -68,7 +84,7 @@ def liens(texte):
 
 # ---------- Markdown : seulement ce que nos fiches utilisent ----------
 def echappe(t):
-    return html.escape(t, quote=False)
+    return html.escape(UNITES.sub("\\1\u00a0", t), quote=False)  # "190 °C" ne se coupe pas en fin de ligne
 
 
 def ligne(t, nom):
@@ -92,15 +108,15 @@ def cellules(l):
     return [c.strip() for c in re.split(r"(?<!\\)\|", l.strip().strip("|"))]
 
 
-def markdown(texte, nom):
-    sortie, lignes, i = [], texte.strip().split("\n"), 0
+def decoupe(texte):
+    """Découpe un texte : ("titre", niveau, t), ("liste", None, points), ("etapes", départ, points), ("tableau", None, rangées), ("paragraphe", None, lignes)"""
+    lignes, i = texte.strip().split("\n"), 0
     while i < len(lignes):
         l = lignes[i]
         if not l.strip() or l.strip() == "---":
             i += 1
         elif m := re.match(r"(#{1,4}) (.+)", l):
-            n = len(m[1])
-            sortie.append(f"<h{n}>{ligne(m[2], nom)}</h{n}>")
+            yield "titre", len(m[1]), m[2]
             i += 1
         elif m := re.match(r"(-|\d+\.) ", l):
             motif, points = (r"- (.+)" if m[1] == "-" else r"\d+\. (.+)"), []
@@ -110,29 +126,114 @@ def markdown(texte, nom):
                 elif lignes[i].strip() or not re.match(motif, next((s for s in lignes[i:] if s.strip()), "")):
                     break  # une ligne vide entre deux points ne coupe pas la liste
                 i += 1
-            depart = 1 if m[1] == "-" else int(m[1][:-1])
-            reprise = f' start="{depart}" style="counter-reset:etape {depart - 1}"' if depart != 1 else ""
-            sortie.append("<ul>" if m[1] == "-" else f"<ol{reprise}>")
-            for p in points:
-                p = re.sub(r"^<strong>(Minutes? [^<]*?)\.?</strong>\s*", r'<b class="minute">\1</b> ', ligne(p, nom))
-                sortie.append(f"<li>{p}</li>")
-            sortie.append("</ul>" if m[1] == "-" else "</ol>")
+            yield ("liste", None, points) if m[1] == "-" else ("etapes", int(m[1][:-1]), points)
         elif l.startswith("|"):
             t = []
             while i < len(lignes) and lignes[i].startswith("|"):
                 t.append(cellules(lignes[i]))
                 i += 1
-            sortie.append("<table><tr>" + "".join(f"<th>{ligne(c, nom)}</th>" for c in t[0]) + "</tr>")
-            sortie += ["<tr>" + "".join(f"<td>{ligne(c, nom)}</td>" for c in r) + "</tr>" for r in t[2:]]
-            sortie.append("</table>")
+            yield "tableau", None, t[:1] + t[2:]
         else:
-            p = [ligne(l, nom)]
+            p = [l]
             i += 1
             while i < len(lignes) and lignes[i].strip() and not re.match(r"(#{1,4} |- |\d+\. |\||---$)", lignes[i]):
-                p.append(ligne(lignes[i], nom))
+                p.append(lignes[i])
                 i += 1
-            sortie.append("<p>" + "<br>".join(p) + "</p>")
+            yield "paragraphe", None, p
+
+
+def markdown(texte, nom):
+    sortie = []
+    for sorte, n, c in decoupe(texte):
+        if sorte == "titre":
+            sortie.append(f"<h{n}>{ligne(c, nom)}</h{n}>")
+        elif sorte == "tableau":
+            rangees = ["<tr>" + "".join(f"<{b}>{ligne(x, nom)}</{b}>" for x in r) + "</tr>" for b, r in zip(["th"] + ["td"] * len(c), c)]
+            sortie.append("<table>" + "".join(rangees) + "</table>")
+        elif sorte == "paragraphe":
+            sortie.append("<p>" + "<br>".join(ligne(l, nom) for l in c) + "</p>")
+        else:
+            points = [re.sub(r"^<strong>(Minutes? [^<]*?)\.?</strong>\s*", r'<b class="minute">\1</b> ', ligne(p, nom)) for p in c]
+            balise = "ul" if sorte == "liste" else "ol"
+            reprise = f' start="{n}" style="counter-reset:etape {n - 1}"' if (n or 1) != 1 else ""
+            sortie.append(f"<{balise}{reprise}>" + "".join(f"<li>{p}</li>" for p in points) + f"</{balise}>")
     return "\n".join(sortie)
+
+
+# ---------- semaine.json : le menu et ses fiches, pour Tavla (l'écran de cuisine) ----------
+# Un champ peut s'ajouter ; en retirer un, ou changer son sens, demande un nouveau numéro de FORMAT.
+FORMAT = 1
+
+
+def morceaux(t, nom):
+    """ "Four à **180 °C**" donne [{"texte": "Four à "}, {"texte": "180 °C", "gras": true}]. Jamais de HTML ; d'un lien, il reste le texte."""
+    t = re.sub(r"\[\[([^|\]]+)(?:\|([^\]]+))?\]\]", lambda m: m[2] or FICHES.get(m[1].split("/")[-1], {}).get("title", m[1]), t.replace("\\|", "|"))
+    t = re.sub(r"\[([^\]]+)\]\(https?://[^)]+\)", r"\1", t)
+    sortie, style = [], {}
+    for m in re.split(r"(\*\*|\*)", t):
+        if m in ("*", "**"):
+            cle = "gras" if m == "**" else "italique"
+            style = {k: v for k, v in style.items() if k != cle} if cle in style else {**style, cle: True}
+        elif m:
+            sortie.append({"texte": m, **style})
+    if style:
+        ERREURS.append(f"{nom} : étoile de gras ou d'italique non fermée, {t[:50]}")
+    return sortie
+
+
+def en_blocs(texte, nom):
+    noms = {"liste": "elements", "etapes": "elements", "tableau": "lignes"}
+    sortie = []
+    for sorte, _, c in decoupe(texte):
+        if sorte == "tableau":
+            c = [[morceaux(x, nom) for x in r] for r in c]
+            sortie.append({"type": sorte, "entete": c[0], "lignes": c[1:]})
+        else:
+            sortie.append({"type": sorte, noms[sorte]: [morceaux(x, nom) for x in c]} if sorte in noms
+                          else {"type": "paragraphe", "texte": morceaux(c if sorte == "titre" else " ".join(c), nom)})
+    return sortie
+
+
+def en_etapes(titre, texte, nom):
+    """Des groupes {"titre", "etapes": [{"minute", "texte"}]}. Un groupe commence au titre de la partie ou à une ligne en gras."""
+    groupes = [{"titre": titre, "etapes": []}]
+    for sorte, _, c in decoupe(texte):
+        if sorte == "paragraphe" and re.fullmatch(r"\*\*[^*]+\*\*", c[0]) and len(c) == 1:
+            groupes.append({"titre": c[0].strip("*"), "etapes": []})
+            continue
+        for p in c if sorte == "etapes" else [" ".join(c)]:
+            m = re.match(r"\*\*Minutes? (\d+)(?: ([^*]+?))?\.?\*\*\s*(.*)", p)
+            texte_seul = (f"{m[2][:1].upper()}{m[2][1:]}. " if m[2] else "") + m[3] if m else p
+            groupes[-1]["etapes"].append({"minute": int(m[1]) if m else None, "texte": morceaux(texte_seul, nom)})
+    return [g for g in groupes if g["etapes"]]
+
+
+def en_fiche(f):
+    """Toute la fiche, rangée par parties. Ce qui n'a pas de place prévue va dans "autres"."""
+    intro, parts = sections(sans_favori(f["corps"]))
+    d = {"titre": f["title"], "temps": f["temps"], "minutes": f["minutes"], "resume": en_blocs(sans_images(intro), f["nom"]), "a_savoir": None,
+         "ingredients": [], "mise_en_place": [], "etapes": [], "astuce_enfant": [], "deroule": [], "autres": []}
+    simples = {"Ingrédients": "ingredients", "Mise en place": "mise_en_place", "Astuce enfant": "astuce_enfant"}
+    for titre, corps in parts:
+        if titre in simples:
+            d[simples[titre]] = en_blocs(corps, f["nom"])
+        elif titre.startswith(("À savoir", "À lire")) and not d["a_savoir"]:
+            d["a_savoir"] = {"titre": titre, "blocs": en_blocs(corps, f["nom"])}
+        elif titre == "Étapes" or titre.startswith(("Le matin", "Le soir")):
+            d["etapes"] += en_etapes("" if titre == "Étapes" else titre, corps, f["nom"])
+        elif titre == "Timing":
+            d["deroule"] = [{"minute": int(m) if m.isdigit() else None, "moment": f"{m} min" if m.isdigit() else m, "texte": morceaux(a, f["nom"])}
+                            for m, a in rangees_du_timing(corps, f["nom"])]
+        else:
+            d["autres"].append({"titre": TITRES.get(titre, titre), "blocs": en_blocs(corps, f["nom"])})
+    return d
+
+
+def ecrire_semaine(periodes):
+    fiches = dict.fromkeys(s for p in periodes for r in p["repas"] for s in [r["slug"], *r["autres_fiches"]] if s)
+    maintenant = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Oslo")).isoformat(timespec="seconds")
+    d = {"format": FORMAT, "publie": maintenant, "periodes": sorted(periodes, key=lambda p: p["debut"]), "fiches": {s: en_fiche(FICHES[s]) for s in fiches}}
+    (SORTIE / "semaine.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 # ---------- Pages ----------
@@ -141,8 +242,9 @@ def page(adresse, titre, contenu, actif, classe="", resume="Menu de la semaine, 
     chemin = SORTIE / (adresse + "index.html" if adresse in ("", "recettes/") else adresse + ".html")
     chemin.parent.mkdir(parents=True, exist_ok=True)
     nav = "".join(
-        f'<a href="{SITE}{u}"{" aria-current=page" if a == actif else ""}>{n}</a>'
+        f'<a href="{SITE}{u}"{" aria-current=page" if a == actif else ""}><svg viewBox="0 0 24 24" aria-hidden="true">{ICONES[a]}</svg>{n}</a>'
         for a, u, n in (("menu", "", "Menu"), ("courses", "courses", "Courses"), ("recettes", "recettes/", "Recettes")))
+    polices = "".join(f'<link rel="preload" as="font" type="font/woff2" crossorigin href="{SITE}{p}">' for p in POLICES)
     titre, resume = html.escape(titre), html.escape(resume)
     chemin.write_text(f"""<!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><title>{titre} · Cuisine</title>
@@ -151,7 +253,8 @@ def page(adresse, titre, contenu, actif, classe="", resume="Menu de la semaine, 
 <meta name="description" content="{resume}"><meta property="og:title" content="{titre}"><meta property="og:description" content="{resume}">
 <meta property="og:url" content="{DOMAINE}{SITE}{adresse}"><meta property="og:image" content="{DOMAINE}{SITE}icon.png">
 <link rel="icon" href="{SITE}icon.png"><link rel="apple-touch-icon" href="{SITE}icon.png">
-<link rel="stylesheet" href="{SITE}style.css?{VERSION}"><script defer src="{SITE}site.js?{VERSION}"></script></head>
+<meta name="theme-color" content="#f6f6f9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#15122b" media="(prefers-color-scheme: dark)">
+{polices}<link rel="stylesheet" href="{SITE}style.css?{VERSION}"><script defer src="{SITE}site.js?{VERSION}"></script></head>
 <body class="{classe}"><main>{contenu}</main><nav>{nav}</nav></body></html>""", encoding="utf-8")
 
 
@@ -185,27 +288,43 @@ def famille(f):
     ERREURS.append(f"{f['nom']} : protéine inconnue, {f.get('proteine')} (à ajouter dans FAMILLES, construire.py)")
 
 
+def rangees_du_timing(corps, nom):
+    tableau = next((c for sorte, _, c in decoupe(corps) if sorte == "tableau"), [[]])
+    if [simple(c) for c in tableau[0]] != ["minute", "action"] or any(len(r) != 2 for r in tableau) or len(list(decoupe(corps))) != 1:
+        return ERREURS.append(f"{nom} : le Timing doit être un tableau Minute | Action, et rien d'autre") or []
+    return tableau[1:]
+
+
+def deroule(corps, nom):
+    """Le tableau "Minute | Action" devient une ligne verticale, comme sur Tavla."""
+    return '<ul class="deroule">' + "".join(
+        f'<li><span{" class=min" if m.isdigit() else ""}>{ligne(m, nom)}</span><span>{ligne(a, nom)}</span></li>' for m, a in rangees_du_timing(corps, nom)) + "</ul>"
+
+
 def fiche(f):
-    intro, parts = sections(re.sub(r"^⭐ \[Mettre en favori\].*$", "", f["corps"], flags=re.M))
+    intro, parts = sections(sans_favori(f["corps"]))
     parts = [(TITRES.get(t, t), c) for t, c in parts]
-    parts.sort(key=lambda p: p[0].startswith("Déroulé"))  # le déroulé répète les étapes : à la fin, replié
+    parts.sort(key=lambda p: p[0] == "Déroulé")  # le déroulé répète les étapes : à la fin, replié
     noms = [t for t, _ in parts]
     etapes = next((t for t in ("Étapes", "Le matin", "Le matin (10 minutes)", "Le soir") if t in noms), None)
     blocs = []
     for nom, corps in parts:
-        c = markdown(corps, f["nom"])
-        if nom.startswith("Déroulé"):
-            blocs.append(f"<details><summary>{nom}</summary>{c}</details>")
+        if nom == "Déroulé":
+            blocs.append(f"<details><summary>{nom}</summary>{deroule(corps, f['nom'])}</details>")
         else:
+            c = markdown(corps, f["nom"])
             ident = "etapes" if nom == etapes else simple(nom).replace(" ", "-")
             alerte = ' class="alerte"' if nom.startswith(("À savoir", "À lire")) else ""
             blocs.append(f'<section id="{ident}"{alerte}><h2>{echappe(nom)}</h2>{c}</section>')
     if "Ingrédients" not in noms or not etapes:
         ERREURS.append(f"{f['nom']} : il manque les ingrédients ou les étapes")
-    resume = re.sub(r"\*|\[\[[^|\]]*\|?|\]\]", "", intro.strip().split("\n")[0])
+    else:  # sur grand écran, les ingrédients restent à gauche de tout ce qui les suit
+        blocs.insert(noms.index("Ingrédients"), '<div class="colonnes">')
+        blocs.append("</div>")
+    resume = re.sub(r"\*|\[\[[^|\]]*\|?|\]\]", "", sans_images(intro).strip().split("\n")[0])
     page(f"recettes/{f['slug']}", f["title"], f"""<h1>{echappe(f["title"])}</h1>
 <div class="raccourcis"><a href="#ingredients">Ingrédients</a> <a href="#etapes">Étapes</a></div>
-<div class="intro">{markdown(intro, f["nom"])}</div>
+<div class="intro">{markdown(sans_images(intro), f["nom"])}</div>
 """ + "\n".join(blocs), "recettes", "fiche", resume)
 
 
@@ -246,12 +365,13 @@ def date_du_soir(jour, repere, nom):
 
 
 def menu(f, adresse):
+    """Écrit la page et rend la période pour semaine.json."""
     intro, parts = sections(f["corps"])
     titre = re.search(r"^# (.+)$", intro, re.M)
     lignes = [cellules(l) for l in intro.split("\n") if l.startswith("|")]
     colonnes = [simple(c) for c in lignes[0]] if lignes else []
     if not titre or "jour" not in colonnes or "plat" not in colonnes:
-        return ERREURS.append(f"{f['nom']} : il faut un titre # et un tableau avec les colonnes Jour et Plat")
+        sys.exit(f"{f['nom']} : il faut un titre # et un tableau avec les colonnes Jour et Plat")
     titre, soirs = sans_emoji(titre[1]), []
     for r in lignes[2:]:
         r = dict(zip(colonnes, r))
@@ -269,8 +389,8 @@ def menu(f, adresse):
         repas = r.get("repas", "")
         interieur = (f'<i>{echappe(jour)}{f" <span>{echappe(repas)}</span>" if repas else ""}</i><span>{ligne(plat, f["nom"])}</span>'
                      f'<b>{echappe(temps)}</b>' + (f"<small>{echappe(note)}</small>" if note else ""))
-        soirs.append(dict(date=date_du_soir(jour, datetime.date.fromisoformat(f["date"]), f["nom"]), midi=simple(repas) == "dejeuner",
-                          notes=[f"Avec : [[{c}]]" for c in cibles[1:]], html=f'<a href="{SITE}recettes/{fait["slug"]}">{interieur}</a>' if fait else f"<div>{interieur}</div>"))
+        soirs.append(dict(date=date_du_soir(jour, datetime.date.fromisoformat(f["date"]), f["nom"]), midi=bool({"dejeuner", "midi"} & set(simple(jour + " " + repas).split())),
+                          plat=plat, temps=fait["temps"] if fait else temps, minutes=fait["minutes"] if fait else None, cibles=cibles, notes=[f"Avec : [[{c}]]" for c in cibles[1:]], html=f'<a href="{SITE}recettes/{fait["slug"]}">{interieur}</a>' if fait else f"<div>{interieur}</div>"))
     # Une phrase qui commence par un jour ("Jeudi, ...") va sous ce jour, avec celles qui la suivent
     apres = []
     for bloc in re.split(r"\n\s*\n", re.sub(r"^(#|\|).*$", "", intro, flags=re.M).strip()):
@@ -292,6 +412,10 @@ def menu(f, adresse):
     corps = "".join(f'<li data-date="{s["date"]}"{" data-midi" if s["midi"] else ""}>{s["html"]}'
                     + (f'<p>{ligne(" ".join(s["notes"]), f["nom"])}</p>' if s["notes"] else "") + "</li>" for s in soirs)
     page(adresse, titre, f'<h1>{echappe(titre)}</h1><ul class="lignes soirs">{corps}</ul>' + "".join(apres), "menu", "menu")
+    return {"titre": titre, "debut": f'{min(s["date"] for s in soirs)}', "fin": f'{max(s["date"] for s in soirs)}', "repas": [
+        {"date": f'{s["date"]}', "moment": "midi" if s["midi"] else "soir", "titre": "".join(m["texte"] for m in morceaux(s["plat"], f["nom"])),
+         "temps": s["temps"], "minutes": s["minutes"], "slug": s["cibles"][0] if s["cibles"] else None, "autres_fiches": s["cibles"][1:],
+         "a_faire": morceaux(" ".join(s["notes"][len(s["cibles"][1:]):]), f["nom"])} for s in soirs]}
 
 
 def courses(f, adresse, listes):
@@ -366,6 +490,7 @@ def main():
         fiche(f)
     comptes = recettes()
     publiees = [n for n in textes if n.startswith("courses-") and n in ADRESSES]
+    periodes = []
     for nom, f in textes.items():
         if nom == "courses":  # page relais de l'ancien site : /courses est la liste elle-même
             continue
@@ -377,13 +502,15 @@ def main():
                 produits = n
                 renvoi(nom, "courses")
         else:
-            menu(f, ADRESSES[nom])
+            periodes.append(menu(f, ADRESSES[nom]))
+    ecrire_semaine(periodes)
     page("404", "Page introuvable", "<h1>Page introuvable</h1><p>Choisis Menu, Courses ou Recettes dans la barre.</p>", "")
 
     for n in ("style.css", "site.js", "icon.png"):
         shutil.copy(ICI / n, SORTIE / n)
+    shutil.copytree(ICI / "polices", SORTIE / "polices")  # avec leur licence
     semaine = [c.split("/")[-1] for c in liens(accueil["corps"]) if c.split("/")[-1] in FICHES]
-    hors_ligne = ["", "courses", "recettes/", f"style.css?{VERSION}", f"site.js?{VERSION}"] + [f"recettes/{s}" for s in semaine]
+    hors_ligne = ["", "courses", "recettes/", f"style.css?{VERSION}", f"site.js?{VERSION}", *POLICES] + [f"recettes/{s}" for s in semaine]
     (SORTIE / "sw.js").write_text((ICI / "sw.js").read_text(encoding="utf-8").replace("[]", json.dumps(hors_ligne), 1), encoding="utf-8")
 
     if ERREURS:
