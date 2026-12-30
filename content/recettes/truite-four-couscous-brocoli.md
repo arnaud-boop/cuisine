@@ -59,7 +59,3 @@ Retirer les rondelles de citron de sa part. Son couscous sans persil, le brocoli
 | 14 | Couscous, eau bouillante, couvrir 10 min |
 | 24 | Sortir la truite |
 | 28 | Égrener, dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Truite%20au%20four%2C%20couscous%20complet%2C%20brocoli)

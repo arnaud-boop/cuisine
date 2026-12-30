@@ -57,7 +57,3 @@ Mettre de côté une portion de pâtes nature avec un filet d'huile d'olive, et 
 | 20 | Égoutter les pâtes |
 | 21 | Thon hors du feu |
 | 22 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20P%C3%A2tes%20compl%C3%A8tes%20au%20thon%2C%20tomate%20et%20courgette)

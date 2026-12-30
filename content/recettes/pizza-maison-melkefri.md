@@ -91,7 +91,3 @@ Lui faire garnir sa propre moitié de pizza. Choisir ce qu'on met dessus est sou
 ## Make-ahead
 
 La pâte se fait la veille et passe la nuit au frigo : la levée lente donne une pâte plus savoureuse. La sauce se prépare aussi à l'avance, elle ne demande aucune cuisson.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pizza%20maison%20melkefri%2C%20jambon%20et%20champignons)

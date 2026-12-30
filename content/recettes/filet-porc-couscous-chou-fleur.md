@@ -56,7 +56,3 @@ La moutarde peut être trop forte pour elle. Prélever deux médaillons avant l'
 | 20 | Égoutter le chou-fleur |
 | 21 | Réchauffage des médaillons |
 | 23 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Filet%20de%20porc%20en%20m%C3%A9daillons%2C%20couscous%20complet%2C%20chou-fleur)

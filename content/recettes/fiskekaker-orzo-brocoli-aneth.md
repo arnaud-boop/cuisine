@@ -62,7 +62,3 @@ Les fiskekaker passent en général bien : elles ressemblent à des galettes plu
 | 10 | Brocoli avec l'orzo, 6 min |
 | 16 | Égoutter, sauce à l'aneth 2 min |
 | 19 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Fiskekaker%20po%C3%AAl%C3%A9es%2C%20orzo%2C%20brocoli%2C%20sauce%20cr%C3%A8me%20v%C3%A9g%C3%A9tale%20%C3%A0%20l%27aneth)

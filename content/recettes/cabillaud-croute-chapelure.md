@@ -86,7 +86,3 @@ La croûte dorée aide beaucoup : ça ressemble à un poisson pané, ce qui est 
 ## Make-ahead
 
 Le mélange de chapelure se prépare le matin et se garde dans une boîte fermée. La polenta, jamais à l'avance.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%20au%20four%20en%20cro%C3%BBte%20de%20chapelure%20aux%20herbes)

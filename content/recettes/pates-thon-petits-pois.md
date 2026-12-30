@@ -67,7 +67,3 @@ Prélever sa portion de pâtes et de petits pois **avant d'ajouter le citron et 
 ## Make-ahead
 
 Rien. C'est le principe de cette recette.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20P%C3%A2tes%20compl%C3%A8tes%20au%20thon%20et%20petits%20pois%2C%20huile%20d%27olive%20et%20citron)

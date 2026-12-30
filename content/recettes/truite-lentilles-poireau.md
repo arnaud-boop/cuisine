@@ -60,7 +60,3 @@ temps: 30 min
 | 19 | Pain grillé |
 | 23 | Truite sortie |
 | 25 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Truite%20au%20four%2C%20lentilles%20au%20poireau%2C%20pain%20grill%C3%A9)

@@ -60,7 +60,3 @@ La patate douce rôtie est sucrée et colorée, elle passe en général bien. Lu
 ## Make-ahead
 
 Les patates douces s'épluchent et se coupent le matin, dans un saladier d'eau froide au frigo.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%20au%20four%2C%20patate%20douce%20et%20chou-fleur%20r%C3%B4tis)

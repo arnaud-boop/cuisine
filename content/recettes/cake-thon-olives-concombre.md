@@ -66,7 +66,3 @@ Le cake se mange avec les doigts, en tranches épaisses : c'est en général le 
 | 14 | Cuisson, 45 min |
 | 59 | Tiédir 10 min, démouler |
 | Le midi | Concombre en vinaigrette, 10 min |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cake%20sal%C3%A9%20au%20thon%20et%20aux%20olives%2C%20concombre%20%C3%A0%20la%20ciboulette)

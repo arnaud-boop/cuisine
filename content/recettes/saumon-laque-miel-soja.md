@@ -86,7 +86,3 @@ Prélever un morceau de saumon **avant le deuxième badigeonnage** : il sera cui
 ## Make-ahead
 
 La laque se prépare la veille et se garde au frigo dans un bocal fermé. Les haricots verts peuvent être équeutés le matin.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Saumon%20au%20four%20laqu%C3%A9%20miel-soja)

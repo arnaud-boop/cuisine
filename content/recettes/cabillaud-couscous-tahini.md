@@ -58,7 +58,3 @@ Sauce à part, pas sur le poisson : elle choisit. Les sugar snaps se mangent ave
 ## Make-ahead
 
 La sauce tahini se fait la veille et se garde 3 jours au frais. Elle épaissit au froid : la détendre avec une cuillère d'eau avant de servir.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%20au%20four%2C%20couscous%20complet%2C%20sugar%20snaps%2C%20sauce%20tahini-citron)

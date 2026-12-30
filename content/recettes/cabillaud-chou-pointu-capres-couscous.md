@@ -72,7 +72,3 @@ Prélever son chou avant les câpres. Lui servir le poisson émietté sur le cou
 | 22 | Poisson, 8 à 10 min ; couscous |
 | 31 | Câpres, margarine, citron, aneth |
 | 34 | À table |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%2C%20chou%20pointu%20aux%20c%C3%A2pres%20et%20au%20citron%2C%20couscous)

@@ -80,7 +80,3 @@ Lui donner un coin de croûte bien dorée et retirer ses olives. Le cumin est do
 ## Make-ahead
 
 La garniture se fait la veille. La remettre à bouillir avant de poser la pâte. Un reste se réchauffe 10 minutes à 180 °C.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Gratin%20de%20poulet%20et%20courgettes%2C%20cro%C3%BBte%20au%20ma%C3%AFs)

@@ -57,7 +57,3 @@ Lui laisser une petite coupelle de ketchup ou de moutarde douce pour tremper : c
 ## Make-ahead
 
 Le poulet se pane le matin et se garde au frais sur une assiette, à plat et non couvert, pour que la chapelure reste sèche.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Goujons%20de%20poulet%20pan%C3%A9s%20au%20four)

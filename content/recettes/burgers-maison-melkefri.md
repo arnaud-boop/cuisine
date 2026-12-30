@@ -89,7 +89,3 @@ Le montage libre est exactement ce qu'il faut : elle choisit ce qu'elle met. Pou
 ## Make-ahead
 
 C'est la recette de la semaine où ça compte le plus. La veille : façonner les steaks, les empiler séparés par du papier sulfurisé, filmer. Le matin : éplucher et couper les quartiers de pommes de terre et les laisser dans l'eau froide au frigo, bien les sécher avant de les huiler. Le soir passe alors de 65 à 40 minutes.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Burgers%20maison%20melkefri%20et%20quartiers%20de%20pommes%20de%20terre)

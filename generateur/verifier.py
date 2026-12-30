@@ -80,7 +80,7 @@ if publiees != attendues:
 RENOMMES = {"Make-ahead": "À l'avance", "Timing": "Déroulé"}
 for nom in sorted(attendues & publiees):
     corps = fiches[pathlib.Path(nom).stem].split("---\n", 2)[2]
-    corps = re.sub(r"^⭐ \[Mettre en favori\].*$|^\| Minute \| Action \|$", "", corps, flags=re.M)
+    corps = re.sub(r"^\| Minute \| Action \|$", "", corps, flags=re.M)
     for avant, apres in RENOMMES.items():
         corps = re.sub(rf"^(## \W*){avant}$", rf"\1{apres}", corps, flags=re.M)
     voulu = mots(sans_balisage(corps) + " " + titre(fiches[pathlib.Path(nom).stem]) + " Ingrédients Étapes")  # le titre et les deux raccourcis
@@ -162,7 +162,7 @@ vu = mots(" ".join(f'{p["titre"]} {textes(p["notes"])} ' + " ".join(textes(r["a_
 if voulu != vu:
     fautes.append(f"semaine.json, texte des menus : perdu {dict(voulu - vu)}, ajouté {dict(vu - voulu)}")
 for slug, f in semaine["fiches"].items():
-    corps = re.sub(r"^⭐ \[Mettre en favori\].*$|^\| Minute \| Action \|$|^## \W*(Ingrédients|Mise en place|Étapes|Astuce enfant|Timing)$", "", fiches[slug].split("---\n", 2)[2], flags=re.M)
+    corps = re.sub(r"^\| Minute \| Action \|$|^## \W*(Ingrédients|Mise en place|Étapes|Astuce enfant|Timing)$", "", fiches[slug].split("---\n", 2)[2], flags=re.M)
     corps = re.sub(r"^\d+\. (\*\*Minutes?)?|Make-ahead", lambda m: "À l'avance" if m[0] == "Make-ahead" else "", corps, flags=re.M)
     voulu, vu = mots(sans_balisage(corps) + " " + titre(fiches[slug])), mots(textes(f))
     if voulu != vu:

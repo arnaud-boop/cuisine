@@ -75,7 +75,3 @@ Servir sa purée et ses haricots séparés. Pour sa truite : retirer la peau, pa
 ## Make-ahead
 
 Le matin : éplucher et couper les patates douces, les garder dans l'eau froide au frigo. Le soir commence alors à la minute 16, soit 16 minutes de gagnées.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Truite%20au%20four%20%C3%A0%20l%27aneth%2C%20pur%C3%A9e%20de%20patate%20douce%2C%20haricots%20verts)

@@ -84,7 +84,3 @@ C'est l'atout du plat : chacun dit ce qu'il veut dedans. Pour les plus jeunes, f
 ## Make-ahead
 
 La pâte se fait la veille et n'en sera que meilleure. Les champignons se poêlent le matin. La salade se prépare 1 heure avant, le vinaigre empêche la pomme de noircir.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Galettes%20de%20sarrasin%20garnies%2C%20salade%20de%20carotte%20et%20pomme)

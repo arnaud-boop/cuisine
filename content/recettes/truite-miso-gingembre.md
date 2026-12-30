@@ -84,7 +84,3 @@ Le miso est salé et fermenté, c'est un goût nouveau. Prélever un morceau de 
 ## Make-ahead
 
 La marinade au miso se prépare plusieurs jours à l'avance. La truite peut être enduite le matin et rester au frigo : elle n'en sera que plus parfumée.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Truite%20au%20four%20au%20miso%20et%20gingembre)

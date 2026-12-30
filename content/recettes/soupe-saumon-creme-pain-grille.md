@@ -78,7 +78,3 @@ Sortir ses cubes de saumon et les poser sur une petite assiette, la soupe et le 
 ## Make-ahead
 
 La soupe se fait la veille jusqu'à la minute 31. Le lendemain, la réchauffer doucement, puis ajouter la crème et le saumon : 15 minutes.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Soupe%20de%20saumon%20%C3%A0%20la%20cr%C3%A8me%2C%20pain%20grill%C3%A9)

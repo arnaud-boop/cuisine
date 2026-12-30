@@ -58,7 +58,3 @@ Prélever une portion de viande **avant les épices et la tomate**, à la minute
 | 10 | Petits pois, 4 min |
 | 17 | Pitas à la poêle sèche |
 | 20 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20B%C5%93uf%20hach%C3%A9%20%C3%A0%20la%20tomate%20et%20cumin%2C%20pita%20grill%C3%A9)

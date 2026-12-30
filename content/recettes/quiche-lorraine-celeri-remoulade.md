@@ -80,7 +80,3 @@ La quiche passe en général très bien. Pour le céleri, lui servir une petite 
 ## Make-ahead
 
 Le tout se fait la veille au soir ou le matin même. Le midi, servir la quiche tiède, ou la réchauffer 15 minutes à 150 °C. Le céleri rémoulade se garde 2 jours au frais.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Quiche%20lorraine%20et%20c%C3%A9leri%20r%C3%A9moulade)

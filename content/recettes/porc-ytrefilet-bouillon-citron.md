@@ -88,7 +88,3 @@ Prélever une tranche de porc **avant de la remettre dans la sauce**, à la fin 
 ## Make-ahead
 
 Les pommes de terre s'épluchent et se coupent le matin, à garder dans un saladier d'eau froide au frigo. C'est 8 minutes gagnées le soir, sur une recette qui en a besoin.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Tranches%20de%20ytrefilet%20de%20porc%2C%20sauce%20bouillon-citron%20aux%20v%C3%A5rl%C3%B8k)

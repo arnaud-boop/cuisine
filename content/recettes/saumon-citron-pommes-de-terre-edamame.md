@@ -56,7 +56,3 @@ Les edamame se mangent avec les doigts. Émietter son saumon sur des pommes de t
 | 21 | Pommes de terre égouttées, huile, citron, persil |
 | 22 | Saumon sorti |
 | 25 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Saumon%20au%20four%20au%20citron%2C%20pommes%20de%20terre%20vapeur%2C%20edamame)

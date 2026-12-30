@@ -58,7 +58,3 @@ Couper son poulet en petits morceaux et le mélanger aux nouilles avec un peu de
 | 24 | Poulet et crème végétale, feu doux, 3 min |
 | 27 | Nouilles égouttées, persil |
 | 30 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Poulet%20%C3%A0%20la%20cr%C3%A8me%20v%C3%A9g%C3%A9tale%20et%20aux%20champignons%2C%20nouilles%2C%20courgette)

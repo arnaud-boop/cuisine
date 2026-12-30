@@ -68,7 +68,3 @@ Lui servir séparément le poisson, les carottes et les pommes de terre, avec un
 | 40 | Poisson, 6 min |
 | 46 | Citron, persil |
 | 48 | À table |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%20%C3%A0%20la%20tomate%2C%20carottes%20et%20pommes%20de%20terre)

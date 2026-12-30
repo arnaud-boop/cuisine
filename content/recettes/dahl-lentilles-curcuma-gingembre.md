@@ -88,7 +88,3 @@ Le dahl est doux et sans piment, mais sa couleur jaune vif et sa texture de pur�
 ## Make-ahead
 
 Le dahl est meilleur le lendemain. Il se prépare entièrement la veille et se garde 4 jours au frigo. Le détendre avec un peu de bouillon au réchauffage.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Dahl%20de%20lentilles%20corail%20au%20curcuma%20et%20gingembre)

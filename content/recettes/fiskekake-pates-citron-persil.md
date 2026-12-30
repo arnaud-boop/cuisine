@@ -76,7 +76,3 @@ Les fiskekaker sont en général bien acceptées, elles ressemblent à des galet
 ## Make-ahead
 
 Rien à préparer à l'avance, la recette est déjà courte.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Fiskekake%20po%C3%AAl%C3%A9es%2C%20p%C3%A2tes%20compl%C3%A8tes%20citron-persil)

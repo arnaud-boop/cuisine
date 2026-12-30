@@ -76,7 +76,3 @@ Son œuf cuit 10 minutes, il est bien dur. Lui servir les nouilles avec peu de s
 | 23 | Garder l'eau, égoutter, rincer |
 | 25 | Sauce détendue, mélanger, goûter |
 | 29 | À table |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Nouilles%20%C3%A0%20la%20cacahu%C3%A8te%2C%20concombre%2C%20%C5%93ufs%20mollets)

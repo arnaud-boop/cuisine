@@ -87,7 +87,3 @@ Prélever une portion de boeuf **avant de verser la sauce**, à la minute 22, et
 ## Make-ahead
 
 La salade de chou est meilleure préparée le matin : plus elle marine, plus elle est tendre. Elle se garde 3 jours au frigo. Les deux sauces se préparent à l'avance.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Boeuf%20hach%C3%A9%20saut%C3%A9%20soja-gingembre%2C%20salade%20de%20chou%20rouge%20%C3%A0%20l%27asiatique)

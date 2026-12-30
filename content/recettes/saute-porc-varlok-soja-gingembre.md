@@ -79,7 +79,3 @@ Prélever une portion de porc et de nouilles **avant de verser la sauce**, à la
 ## Make-ahead
 
 Le chou rouge s'émince le matin et se garde dans une boîte fermée. La sauce se prépare plusieurs jours à l'avance.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Saut%C3%A9%20de%20porc%20aux%20v%C3%A5rl%C3%B8k%2C%20sauce%20soja-gingembre-miel)

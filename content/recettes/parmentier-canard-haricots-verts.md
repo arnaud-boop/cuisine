@@ -82,7 +82,3 @@ Le parmentier est en général un plat qui passe très bien. Lui servir une part
 ## Make-ahead
 
 Le parmentier se monte quelques heures à l'avance et se garde au frais. Compter alors 35 minutes au four au lieu de 25, puis le gril.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Parmentier%20de%20canard%2C%20haricots%20verts)

@@ -57,7 +57,3 @@ L'écrasé de patate douce est sucré et coloré, il passe en général bien. Co
 | 18 | Porc à la Cookut, 3 min par face |
 | 23 | Égoutter et écraser les patates douces |
 | 26 | Citron, dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Porc%20po%C3%AAl%C3%A9%2C%20%C3%A9cras%C3%A9%20de%20patate%20douce%2C%20haricots%20verts)

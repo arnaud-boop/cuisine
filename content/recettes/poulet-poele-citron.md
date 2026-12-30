@@ -60,7 +60,3 @@ Prélever une portion de poulet avant le citron, à la minute 27. Ses pommes de 
 | 26 | Égoutter les pommes de terre, margarine, persil |
 | 27 | Citron sur le poulet hors du feu |
 | 29 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Poulet%20po%C3%AAl%C3%A9%20au%20citron%2C%20pommes%20de%20terre%2C%20petits%20pois)

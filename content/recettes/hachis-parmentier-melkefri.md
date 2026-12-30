@@ -97,7 +97,3 @@ Le hachis parmentier est un des plats les plus faciles à faire accepter : tout 
 ## Make-ahead
 
 C'est la recette de la semaine où ça compte le plus. Le hachis se monte entièrement la veille et se garde au frigo, cru dessus. Il part alors directement au four, 30 minutes au lieu de 20 puisqu'il est froid, et le soir se réduit à rien. Les pommes de terre et la patate douce peuvent aussi simplement être épluchées le matin, dans un saladier d'eau froide.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Hachis%20parmentier%20melkefri%2C%20pur%C3%A9e%20pomme%20de%20terre%20et%20patate%20douce)

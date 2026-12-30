@@ -68,7 +68,3 @@ Servir le dahl en petit bol à tremper avec le pita plutôt qu'en assiette. Les 
 | 13 | Lentilles, coco, bouillon, 18 min feu doux |
 | 29 | Pitas à la poêle sèche |
 | 31 | Citron, dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Dahl%20de%20lentilles%20corail%2C%20pita%2C%20carottes%20r%C3%A2p%C3%A9es)

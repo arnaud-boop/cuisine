@@ -64,7 +64,3 @@ Le panais et la carotte rendent ce velouté sucré, ce qui aide beaucoup à cet 
 ## Make-ahead
 
 Le velouté se fait entièrement la veille, sans la crème. Le jour même, réchauffer à feu doux, couper le feu, puis ajouter la crème.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Velout%C3%A9%20de%20l%C3%A9gumes%20d%27hiver%2C%20cro%C3%BBtons%20dor%C3%A9s%20et%20goujons%20de%20poulet)

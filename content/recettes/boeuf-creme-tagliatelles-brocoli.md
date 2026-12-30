@@ -72,7 +72,3 @@ Ses champignons restent dans le bol. Couper ses lanières de bœuf en petits mor
 | 29 | Farine, tomate, paprika, bouillon, crème |
 | 34 | Égoutter, remettre le bœuf 1 min |
 | 36 | À table |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20B%C5%93uf%20%C3%A0%20la%20cr%C3%A8me%2C%20tagliatelles%2C%20brocoli)

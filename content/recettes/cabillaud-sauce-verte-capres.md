@@ -85,7 +85,3 @@ Les câpres sont le point sensible : acides, salées, avec une texture particuli
 ## Make-ahead
 
 La sauce verte se fait le matin et gagne à reposer. Elle se garde 3 jours au frigo, sous une fine couche d'huile d'olive.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%20au%20four%2C%20sauce%20verte%20aux%20herbes%20et%20c%C3%A2pres)

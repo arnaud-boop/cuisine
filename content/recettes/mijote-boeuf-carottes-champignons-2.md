@@ -74,7 +74,3 @@ La viande est fondante et les carottes deviennent sucrées, ça passe en génér
 ## Make-ahead
 
 Un mijoté est meilleur le lendemain. Il se fait entièrement la veille et se réchauffe 15 minutes à feu doux.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Mijot%C3%A9%20de%20b%C5%93uf%20aux%20carottes%20et%20champignons)

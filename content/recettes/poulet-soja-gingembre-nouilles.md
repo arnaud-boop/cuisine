@@ -65,7 +65,3 @@ Prélever une portion de poulet **avant la sauce**, à la minute 24, et des noui
 | 18 | Nouilles, 4 min |
 | 24 | Sauce sur le poulet, 1 min |
 | 27 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Poulet%20saut%C3%A9%20soja-gingembre%2C%20nouilles%20d%27%C5%93uf%2C%20edamame)

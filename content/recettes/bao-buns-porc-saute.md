@@ -61,7 +61,3 @@ Garnir soi-même est tout l'intérêt du plat. Prélever une portion de porc **a
 | 16 | Sauce, 1 min |
 | 18 | Bao buns à la vapeur |
 | 24 | Service à la table |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Bao%20buns%20au%20porc%20saut%C3%A9%2C%20concombre%20et%20carotte)

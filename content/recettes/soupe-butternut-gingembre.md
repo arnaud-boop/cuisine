@@ -76,7 +76,3 @@ Le butternut est naturellement sucré, c'est ce qui fait passer cette soupe chez
 ## Make-ahead
 
 Le butternut s'épluche et se coupe la veille, à garder dans une boîte fermée au frigo. C'est 10 minutes gagnées. La soupe entière se prépare la veille et se réchauffe très bien, elle est même meilleure le lendemain. Les dés de jambon se poêlent au dernier moment, sinon ils ramollissent.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Soupe%20de%20butternut%20au%20gingembre%2C%20d%C3%A9s%20de%20jambon%20po%C3%AAl%C3%A9s)

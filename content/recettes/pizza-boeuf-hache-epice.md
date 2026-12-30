@@ -88,7 +88,3 @@ Lui faire garnir sa moitié : choisir ce qu'on met dessus est souvent ce qui dé
 ## Make-ahead
 
 La pâte se fait la veille et passe la nuit au frigo, la levée lente donne une meilleure pâte. Le boeuf épicé se cuit le matin.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pizza%20maison%20melkefri%20au%20boeuf%20hach%C3%A9%20%C3%A9pic%C3%A9)

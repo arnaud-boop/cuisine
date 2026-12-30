@@ -65,7 +65,3 @@ temps: 35 min
 ## Make-ahead
 
 Les goujons se panent le matin et se gardent au frigo sur une assiette, séparés par du papier sulfurisé. Le soir tombe alors à 20 minutes.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Goujons%20de%20poulet%20pan%C3%A9s%2C%20p%C3%A2tes%20compl%C3%A8tes%2C%20haricots%20verts)

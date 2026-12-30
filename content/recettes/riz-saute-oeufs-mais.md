@@ -54,7 +54,3 @@ Garder une petite portion de riz nature de côté avant l'étape 6 et lui servir
 | 20 | Riz, 2 min sans remuer |
 | 23 | Œufs, soja, sésame |
 | 25 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Riz%20saut%C3%A9%20aux%20%C5%93ufs%2C%20ma%C3%AFs%20et%20petits%20pois)

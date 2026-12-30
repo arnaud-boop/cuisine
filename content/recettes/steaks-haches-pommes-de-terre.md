@@ -56,7 +56,3 @@ Couper son steak en lanières. Les pommes de terre nature avec un peu de margari
 | 22 | Steaks, 3 min par face |
 | 28 | Égoutter les pommes de terre, margarine |
 | 30 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Steaks%20hach%C3%A9s%2C%20pommes%20de%20terre%2C%20haricots%20verts)

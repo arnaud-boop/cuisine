@@ -56,7 +56,3 @@ Retirer les rondelles de citron de sa part. Le brocoli à côté, non mélangé.
 | 18 | Brocoli, 6 min |
 | 26 | Sortir le saumon |
 | 28 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Saumon%20au%20four%20au%20citron%2C%20riz%2C%20brocoli)

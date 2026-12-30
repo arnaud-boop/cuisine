@@ -92,7 +92,3 @@ La purée de patate douce est sucrée et colorée, elle passe en général très
 ## Make-ahead
 
 Les patates douces s'épluchent et se coupent le matin, à garder dans l'eau froide au frigo.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Truite%20au%20four%2C%20amandes%20grill%C3%A9es%20au%20citron%2C%20pur%C3%A9e%20de%20patate%20douce)

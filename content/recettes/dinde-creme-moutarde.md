@@ -87,7 +87,3 @@ Prélever une portion de dinde **à la fin de l'étape 5**, avant que la sauce n
 ## Make-ahead
 
 Les patates douces peuvent être épluchées et coupées le matin, gardées dans un saladier d'eau froide au frigo. Bien les égoutter et les sécher avant de les huiler, sinon elles cuisent à la vapeur au lieu de rôtir.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20%C3%89minc%C3%A9%20de%20dinde%20%C3%A0%20la%20cr%C3%A8me%20v%C3%A9g%C3%A9tale%20et%20moutarde)

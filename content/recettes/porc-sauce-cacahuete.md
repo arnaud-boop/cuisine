@@ -83,7 +83,3 @@ La sauce cacahuète est souvent un succès chez les enfants, elle est douce et u
 ## Make-ahead
 
 La sauce se prépare 3 jours à l'avance et se garde au frigo. Elle durcit en refroidissant : la détendre à l'eau chaude.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20%C3%89minc%C3%A9%20de%20porc%20sauce%20cacahu%C3%A8te)

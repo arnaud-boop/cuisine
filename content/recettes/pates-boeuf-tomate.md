@@ -60,7 +60,3 @@ Prélever une portion de viande avant les tomates, à la minute 20, si la sauce 
 | 20 | Égoutter les pâtes |
 | 21 | Tomates et origan, 5 min |
 | 26 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20P%C3%A2tes%20compl%C3%A8tes%20au%20b%C5%93uf%20hach%C3%A9%20et%20tomate%2C%20courgette)

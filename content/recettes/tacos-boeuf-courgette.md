@@ -58,7 +58,3 @@ Servir sa tortilla à plat, la viande au centre et le maïs à côté sans rien 
 ## Make-ahead
 
 Les dés de courgette et l'oignon émincé peuvent être préparés le matin et gardés au frais dans une boîte fermée.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Tacos%20maison%20au%20b%C5%93uf%20hach%C3%A9%20et%20courgette)

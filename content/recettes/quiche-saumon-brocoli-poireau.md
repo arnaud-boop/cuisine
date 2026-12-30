@@ -89,7 +89,3 @@ La quiche est un format qui passe bien : tout est fondu ensemble et rien n'est i
 ## Make-ahead
 
 La pâte se fait la veille et se garde au frigo. La quiche est aussi bonne tiède que chaude, et se réchauffe très bien 10 minutes à 160 °C.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Quiche%20melkefri%20au%20saumon%2C%20brocoli%20et%20poireau)

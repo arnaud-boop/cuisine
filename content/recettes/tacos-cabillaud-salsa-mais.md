@@ -51,7 +51,3 @@ temps: 25 min
 | 13 | Poisson, 4 min puis 3 à 4 min |
 | 21 | Tortillas chauffées |
 | 25 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Tacos%20de%20cabillaud%2C%20salsa%20ma%C3%AFs-concombre-tomate)

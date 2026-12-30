@@ -81,7 +81,3 @@ Riz, dinde et petits pois séparés dans l'assiette, la sauce tahini à part : l
 ## Make-ahead
 
 La sauce tahini se prépare la veille et se garde au frigo. Elle épaissit en refroidissant : la détendre avec une cuillère d'eau chaude avant de servir.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Saut%C3%A9%20de%20dinde%20aux%20petits%20pois%2C%20sauce%20tahini-citron%2C%20riz%20basmati)

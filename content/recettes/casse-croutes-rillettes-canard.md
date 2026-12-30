@@ -57,7 +57,3 @@ Pour elle : baguette, margarine et jambon, sans cornichons. Elle peut goûter le
 | 0 | Baguettes coupées |
 | 3 | Garniture |
 | 12 | Emballage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Casse-cro%C3%BBtes%20%3A%20jambon-cornichons%20et%20rillettes%20de%20canard%20maison)

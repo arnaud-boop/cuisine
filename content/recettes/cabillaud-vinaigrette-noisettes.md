@@ -88,7 +88,3 @@ Le cabillaud nu passe en général bien, c'est un poisson doux. Servir sa part *
 ## Make-ahead
 
 Les noisettes se grillent et se concassent plusieurs jours à l'avance, à garder dans un bocal fermé à l'air libre. La vinaigrette se monte alors en 1 minute le soir.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%20au%20four%2C%20vinaigrette%20ti%C3%A8de%20aux%20noisettes%20et%20citron)

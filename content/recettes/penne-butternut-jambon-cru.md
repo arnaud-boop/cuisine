@@ -70,7 +70,3 @@ Lui écraser toute la butternut : elle a des pâtes à la sauce orange, sans mor
 ## Make-ahead
 
 La butternut se coupe la veille (boîte fermée au frigo). Le dîner prend alors 25 minutes.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Penne%20%C3%A0%20la%20butternut%20et%20au%20jambon%20cru)

@@ -51,7 +51,3 @@ Couper sa saucisse en rondelles et lui donner une coupelle de ketchup pour tremp
 | 27 | Haricots 6 min, saucisses 7 min à feu doux |
 | 33 | Égouttage |
 | 35 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Wienerp%C3%B8lser%2C%20pommes%20de%20terre%20r%C3%B4ties%2C%20haricots%20verts)

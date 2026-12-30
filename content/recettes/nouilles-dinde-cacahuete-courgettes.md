@@ -55,7 +55,3 @@ La sauce cacahuète est douce et légèrement sucrée, elle plaît en général 
 | 17 | Nouilles, temps du paquet |
 | 22 | Tout ensemble avec la sauce, 2 min |
 | 25 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Nouilles%20saut%C3%A9es%20%C3%A0%20la%20dinde%2C%20sauce%20cacahu%C3%A8te%2C%20courgettes)

@@ -75,7 +75,3 @@ Servir le dahl en petit bol à tremper avec le pita plutôt qu'en assiette. Mett
 ## Make-ahead
 
 Le dahl est meilleur le lendemain et se garde 4 jours au frigo.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Dahl%20de%20lentilles%20corail%20aux%20tomates%2C%20pita%20grill%C3%A9)

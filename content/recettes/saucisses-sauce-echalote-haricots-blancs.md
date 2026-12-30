@@ -72,7 +72,3 @@ Couper sa saucisse en rondelles et servir la sauce dans un petit bol pour trempe
 | 26 | Écraser les haricots blancs, égoutter les verts |
 | 28 | Saucisses dans la sauce, moutarde hors du feu |
 | 31 | À table |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Saucisses%2C%20sauce%20%C3%A0%20l%27%C3%A9chalote%2C%20haricots%20blancs%20%C3%A9cras%C3%A9s)

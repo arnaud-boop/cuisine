@@ -87,7 +87,3 @@ Un bœuf fondant dans une sauce rouge et douce, où les oignons ont disparu. Le 
 ## Make-ahead
 
 Encore meilleur réchauffé. Le lancer le matin ou la veille : le soir, il reste 15 minutes à feu doux pour le réchauffer et 25 minutes pour le riz et le chou.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20B%C5%93uf%20mijot%C3%A9%20au%20paprika%2C%20riz%2C%20chou%20rouge%20cru)

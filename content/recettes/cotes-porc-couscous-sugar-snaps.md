@@ -64,7 +64,3 @@ Détacher la viande de l'os et la couper en lanières. Sa sauce dans une coupell
 | 24 | Bouillon en trois fois, feu doux, 3 min |
 | 28 | Citron, margarine, persil |
 | 30 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20C%C3%B4tes%20de%20porc%2C%20couscous%20complet%2C%20sugar%20snaps)

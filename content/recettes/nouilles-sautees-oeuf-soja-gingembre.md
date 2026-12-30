@@ -76,7 +76,3 @@ L'œuf au plat posé sur les nouilles est le genre de détail qui rend un plat f
 ## Make-ahead
 
 Le chou rouge et la courgette se coupent le matin, dans une boîte fermée. La sauce se prépare plusieurs jours à l'avance.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Nouilles%20d%27%C5%93uf%20saut%C3%A9es%20aux%20l%C3%A9gumes%2C%20%C5%93uf%20au%20plat%20et%20sauce%20soja-gingembre)

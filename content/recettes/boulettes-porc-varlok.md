@@ -90,7 +90,3 @@ Prélever 4 boulettes **avant de les remettre dans la sauce**, à la fin de l'é
 ## Make-ahead
 
 Les boulettes se façonnent le matin et se gardent au frigo sur une assiette filmée. Ça fait gagner 7 minutes le soir et c'est la meilleure optimisation de cette recette.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Boulettes%20de%20porc%20aux%20v%C3%A5rl%C3%B8k%2C%20sauce%20bouillon-citron)

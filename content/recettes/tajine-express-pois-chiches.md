@@ -87,7 +87,3 @@ Les épices sont douces mais présentes. Prélever une portion de légumes et de
 ## Make-ahead
 
 Le tajine est meilleur réchauffé. Il se prépare entièrement la veille et se garde 3 jours au frigo. Le couscous, en revanche, se fait au dernier moment.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Tajine%20express%20de%20pois%20chiches%2C%20courgette%20et%20carotte)

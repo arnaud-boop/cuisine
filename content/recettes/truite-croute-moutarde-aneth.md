@@ -82,7 +82,3 @@ La croûte dorée aide beaucoup : ça ressemble à un poisson pané. Mais la mou
 ## Make-ahead
 
 Les pommes de terre s'épluchent le matin, dans un saladier d'eau froide. Le mélange chapelure-aneth se prépare aussi à l'avance, dans une boîte fermée.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Truite%20au%20four%20en%20cro%C3%BBte%20moutarde-aneth)

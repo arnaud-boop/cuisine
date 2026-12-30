@@ -53,7 +53,3 @@ C'est souvent un plat qui passe très bien. Si la sauce l'inquiète, lui servir 
 | 16 | Louche d'eau gardée, égouttage |
 | 17 | Mélange hors du feu, 1 min |
 | 20 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20P%C3%A2tes%20compl%C3%A8tes%20fa%C3%A7on%20carbonara%20melkefri%2C%20jambon%20et%20petits%20pois)

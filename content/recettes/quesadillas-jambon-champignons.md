@@ -76,7 +76,3 @@ Laisser garnir sa propre quesadilla : c'est l'atout du plat, elle choisit ce qui
 ## Make-ahead
 
 Les champignons se poêlent le matin et se gardent au frigo. Les bâtonnets de légumes aussi, dans une boîte fermée. Le soir se réduit alors à 15 minutes.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Quesadillas%20melkefri%20au%20jambon%20et%20champignons)

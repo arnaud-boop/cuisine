@@ -91,7 +91,3 @@ C'est souvent un plat qu'ils adorent : viande tendre, sauce douce, carottes et p
 ## Make-ahead
 
 La blanquette est encore meilleure le lendemain. On peut la faire la veille jusqu'à l'étape 9, sans les jaunes. Le jour même, réchauffer doucement, puis faire la liaison et ajouter les petits pois.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Blanquette%20de%20veau%20%C3%A0%20l%27ancienne%2C%20jardini%C3%A8re%20et%20riz)

@@ -56,7 +56,3 @@ Un mini-burger avec un steak plus petit, et la laisser le composer elle-même. L
 ## Make-ahead
 
 Les steaks se façonnent le matin et se gardent au frais entre deux feuilles de papier cuisson. Le chou rouge assaisonné tient aussi très bien quelques heures.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Burgers%20de%20b%C5%93uf%20maison%2C%20chou%20rouge%20et%20concombre)

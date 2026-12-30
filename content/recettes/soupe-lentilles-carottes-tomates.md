@@ -57,7 +57,3 @@ Mixer la moitié de la soupe donne une texture veloutée qui passe souvent mieux
 ## Make-ahead
 
 La soupe se garde 3 jours au frais et elle est meilleure réchauffée.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Soupe-repas%20de%20lentilles%2C%20carottes%20et%20tomates%2C%20pain%20grill%C3%A9)

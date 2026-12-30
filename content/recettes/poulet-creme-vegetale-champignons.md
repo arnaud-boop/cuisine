@@ -88,7 +88,3 @@ Les champignons sont le point sensible, pour la texture plus que pour le goût. 
 ## Make-ahead
 
 Les champignons se poêlent le matin et se gardent au frigo : c'est 8 minutes gagnées le soir, et c'est l'étape la plus longue. Le poulet peut aussi être découpé à l'avance.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20%C3%89minc%C3%A9%20de%20poulet%20%C3%A0%20la%20cr%C3%A8me%20v%C3%A9g%C3%A9tale%20et%20champignons)

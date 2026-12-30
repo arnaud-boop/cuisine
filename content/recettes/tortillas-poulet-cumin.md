@@ -76,7 +76,3 @@ Le service à la table est l'atout de ce plat : elle compose elle-même et prend
 ## Make-ahead
 
 La sauce et les carottes citronnées se préparent le matin et se gardent au frigo.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Tortillas%20au%20poulet%20%C3%A9minc%C3%A9%20et%20cumin)

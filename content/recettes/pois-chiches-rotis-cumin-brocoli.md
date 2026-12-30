@@ -86,7 +86,3 @@ Les pois chiches rôtis croustillants se mangent avec les doigts, comme des chip
 ## Make-ahead
 
 Les pois chiches peuvent être rincés et séchés le matin, à garder à l'air libre dans un saladier, pas au frigo. Ils n'en seront que plus secs, donc plus croustillants.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pois%20chiches%20r%C3%B4tis%20au%20cumin%2C%20brocoli%20r%C3%B4ti%2C%20pita%20grill%C3%A9)

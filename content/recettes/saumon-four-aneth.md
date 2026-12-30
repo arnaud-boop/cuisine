@@ -64,7 +64,3 @@ Retirer les rondelles de citron de sa part et lui donner le morceau le moins cou
 | 26 | Petits pois, 4 min |
 | 30 | Sortir le saumon |
 | 33 | Citron, dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Saumon%20au%20four%20%C3%A0%20l%27aneth%2C%20pommes%20de%20terre%2C%20petits%20pois)

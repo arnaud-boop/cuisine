@@ -53,7 +53,3 @@ Garder un coin sans champignons, avec seulement la tomate, le jambon et le froma
 | 16 | Four, grille du bas, 10 à 12 min |
 | 28 | Repos 2 min |
 | 30 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pizza%20maison%20jambon-champignons)

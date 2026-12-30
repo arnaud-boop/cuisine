@@ -59,7 +59,3 @@ Tout est fondu ensemble, les poireaux disparaissent. Lui servir une part du cent
 | 22 | Garnir et enfourner, 35 min |
 | 30 | Salade |
 | 57 | Sortir, repos 5 min |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Quiche%20melkefri%20aux%20poireaux%20et%20jambon)

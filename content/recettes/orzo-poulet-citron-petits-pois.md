@@ -64,7 +64,3 @@ Très proche de pâtes au poulet : tout est petit et tendre. Prélever sa portio
 | 27 | Vérification de la cuisson |
 | 28 | Feu coupé, citron, huile d'olive |
 | 30 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Orzo%20au%20poulet%2C%20citron%20et%20petits%20pois)

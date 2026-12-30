@@ -66,7 +66,3 @@ Dans la quiche, le brocoli est haché fin et pris dans l'appareil, il passe beau
 ## Make-ahead
 
 Le brocoli se blanchit et s'éponge le matin. La quiche entière se monte le matin et part au four le soir, 40 minutes puisqu'elle est froide.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Quiche%20brocoli-thon)

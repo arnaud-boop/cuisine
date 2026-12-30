@@ -77,7 +77,3 @@ Un des plats les plus sûrs à cet âge. Lui servir une part avec plus de purée
 ## Make-ahead
 
 Le hachis se monte entièrement le matin et se garde au frais, couvert. Le soir, four à **200 °C, 30 min** : le centre doit être chaud et le dessus doré.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Hachis%20parmentier%20melkefri%2C%20haricots%20verts)

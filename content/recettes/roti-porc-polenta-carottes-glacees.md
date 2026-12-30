@@ -91,7 +91,3 @@ La polenta est douce, neutre et fondante : c'est en général l'élément qui pa
 ## Make-ahead
 
 Les carottes se coupent le matin. Le rôti peut être frotté d'herbes la veille et laissé au frigo, il n'en sera que meilleur. La polenta, jamais à l'avance.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20R%C3%B4ti%20de%20porc%20aux%20herbes%2C%20polenta%20cr%C3%A9meuse%20melkefri%2C%20carottes%20glac%C3%A9es)

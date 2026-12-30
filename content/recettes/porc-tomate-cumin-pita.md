@@ -86,7 +86,3 @@ Le service à la table est l'atout de ce plat : elle compose son pita et prend c
 ## Make-ahead
 
 La viande se prépare entièrement la veille et se réchauffe très bien, elle est même meilleure. La salade de concombre et carotte se fait 2 heures avant, pas plus, sinon le concombre rend trop d'eau.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Porc%20hach%C3%A9%20%C3%A0%20la%20tomate%20et%20au%20cumin%2C%20pita%20grill%C3%A9)

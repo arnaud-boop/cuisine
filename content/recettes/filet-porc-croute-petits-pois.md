@@ -76,7 +76,3 @@ Lui servir le bout le plus cuit et le plus croustillant, sans moutarde : ne pas 
 Les étapes 1 à 5 se font dans l'après-midi. Garder le filet enroulé au frigo, sans l'œuf. Le soir : allumer le four, dorer à l'œuf, et compter **40 minutes** de cuisson au lieu de 35. Il ne reste alors que 1 heure, presque sans travail.
 
 Avec une pâte feuilletée (*butterdeig*) : 200 °C chaleur tournante, 30 minutes.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Filet%20de%20porc%20en%20cro%C3%BBte%2C%20petits%20pois%20aux%20lardons)

@@ -48,7 +48,3 @@ Faire une moitié nature, avec seulement la tomate et le fromage. C'est la versi
 | 12 | Champignons et fromage |
 | 15 | Four, grille du bas, 10 à 12 min |
 | 25 | Repos 2 min, puis service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pizza%20maison%20aux%20champignons)

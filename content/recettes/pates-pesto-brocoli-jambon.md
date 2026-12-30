@@ -55,7 +55,3 @@ Le vert peut rebuter. Deux solutions qui marchent : mettre moins de pesto dans s
 ## Make-ahead
 
 Le pesto se prépare la veille et se garde 3 jours au frais, couvert d'un filet d'huile d'olive.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20P%C3%A2tes%20compl%C3%A8tes%20au%20pesto%20de%20brocoli%2C%20d%C3%A9s%20de%20jambon)

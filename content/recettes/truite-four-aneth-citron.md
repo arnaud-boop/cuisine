@@ -82,7 +82,3 @@ Servir sa part de truite **sans les rondelles de citron** et avec très peu d'an
 ## Make-ahead
 
 Les pommes de terre s'épluchent et se coupent le matin et se conservent dans un saladier d'eau froide. Bien les sécher avant de les huiler, sinon elles cuisent à la vapeur au lieu de rôtir.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Truite%20au%20four%20aneth-citron)

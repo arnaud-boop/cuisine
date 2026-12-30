@@ -81,7 +81,3 @@ L'oeuf mollet coupé en deux, avec le jaune qui coule sur les lentilles, est le 
 ## Make-ahead
 
 Les lentilles se cuisent et s'assaisonnent la veille : elles sont meilleures le lendemain, à sortir du frigo 30 minutes avant. Les oeufs mollets, jamais à l'avance.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Lentilles%20beluga%20ti%C3%A8des%20%C3%A0%20l%27%C3%A9chalote%20et%20moutarde%20%C3%A0%20l%27ancienne%2C%20oeuf%20mollet)

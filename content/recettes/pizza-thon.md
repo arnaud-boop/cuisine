@@ -54,7 +54,3 @@ Garder un quart de la pizza avec seulement du fromage, sans thon. Les bâtonnets
 | 14 | Étaler et garnir |
 | 17 | Enfourner, 12 min |
 | 29 | Sortir, repos 2 min |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pizza%20melkefri%20au%20thon)

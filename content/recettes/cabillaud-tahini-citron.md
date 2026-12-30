@@ -88,7 +88,3 @@ Le tahini a un goût prononcé qui peut la rebuter. **Servir sa sauce entièreme
 ## Make-ahead
 
 La sauce tahini se garde 3 jours au frigo. Elle épaissit en refroidissant : la détendre avec une cuillère d'eau chaude avant de servir.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Cabillaud%20au%20four%2C%20sauce%20tahini-citron)

@@ -54,7 +54,3 @@ Couscous, œuf et brocoli nature dans l'assiette, dahl à part dans un petit bol
 | 11 | Brocoli avec les œufs, 7 min |
 | 18 | Égoutter, écaler, égrainer |
 | 21 | À table |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Dahl%20de%20lentilles%2C%20couscous%2C%20brocoli%2C%20%C5%93ufs)

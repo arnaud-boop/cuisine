@@ -59,7 +59,3 @@ Les carottes glacées sont légèrement sucrées, elles passent bien. Couper son
 | 24 | Porc, 3 min par face |
 | 30 | Citron |
 | 32 | Dressage |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Filet%20de%20porc%20po%C3%AAl%C3%A9%2C%20couscous%2C%20carottes%20glac%C3%A9es)

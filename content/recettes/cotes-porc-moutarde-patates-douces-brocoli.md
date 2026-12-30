@@ -65,7 +65,3 @@ Couper sa côte en petits morceaux et servir la sauce à part : la moutarde peut
 | 36 | Patates douces sorties |
 | 37 | Côtes remises dans la sauce |
 | 40 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20C%C3%B4tes%20de%20porc%20%C3%A0%20la%20moutarde%2C%20patates%20douces%20r%C3%B4ties%2C%20brocoli)

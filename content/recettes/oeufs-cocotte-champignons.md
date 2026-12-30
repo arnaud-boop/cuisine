@@ -66,7 +66,3 @@ Si le jaune coulant la gêne, laisser son ramequin 3 minutes de plus au four. Le
 | 26 | Enfourner, 12 min |
 | 28 | Égoutter les pommes de terre |
 | 38 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20%C5%92ufs%20cocotte%20aux%20champignons%2C%20pommes%20de%20terre%20vapeur)

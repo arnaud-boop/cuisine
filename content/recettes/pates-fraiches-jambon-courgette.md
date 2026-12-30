@@ -57,7 +57,3 @@ Prélever une portion de pâtes **avant le citron**, à la minute 18, avec un pe
 | 15 | Pâtes fraîches, 3 min |
 | 18 | Lier hors du feu |
 | 20 | Service |
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20P%C3%A2tes%20fra%C3%AEches%20aux%20%C3%A9pinards%2C%20jambon%20et%20courgette)

@@ -72,7 +72,3 @@ Prélever sa part de bœuf **avant la sauce** si le gingembre la gêne, et lui s
 ## Make-ahead
 
 La sauce se prépare plusieurs jours à l'avance et se garde au frigo. Carottes et concombre peuvent être coupés le matin.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pseudo-bulgogi%20aux%20nouilles%20soba)

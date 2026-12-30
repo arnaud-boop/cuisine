@@ -86,7 +86,3 @@ Prélever sa part de viande **avant de verser la sauce**, à la fin de l'étape 
 ## Make-ahead
 
 La sauce se prépare plusieurs jours à l'avance et se garde au frigo. Les légumes peuvent être coupés le matin et conservés dans une boîte fermée.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Pseudo%20bulgogi%20de%20boeuf%20hach%C3%A9)

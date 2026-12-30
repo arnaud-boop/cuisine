@@ -69,7 +69,3 @@ Servir son velouté avec beaucoup de croûtons, et ses Saint-Jacques coupées en
 ## Make-ahead
 
 Le velouté se prépare la veille ou le matin (sans la crème) et se réchauffe doucement. Les Saint-Jacques se poêlent toujours au dernier moment.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Velout%C3%A9%20de%20potimarron%20%C3%A0%20la%20cr%C3%A8me%2C%20cro%C3%BBtons%20et%20noix%20de%20Saint-Jacques%20po%C3%AAl%C3%A9es)

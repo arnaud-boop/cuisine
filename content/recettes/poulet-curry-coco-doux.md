@@ -86,7 +86,3 @@ Le curry doux est déjà calibré pour elle, mais prélever une portion de poule
 ## Make-ahead
 
 Le curry se prépare entièrement la veille et se réchauffe très bien à feu doux. Le riz et les haricots verts se font au dernier moment.
-
----
-
-⭐ [Mettre en favori](https://wa.me/?text=Favori%20%3A%20Poulet%20au%20curry%20de%20coco%20doux)

@@ -48,11 +48,6 @@ def sans_images(t):
     return re.sub("[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]+ ?", "", t)
 
 
-def sans_favori(corps):
-    """L'ancien lien WhatsApp "Mettre en favori" n'est pas repris."""
-    return re.sub(r"^⭐ \[Mettre en favori\].*$", "", corps, flags=re.M)
-
-
 def lire(chemin):
     brut, nom = chemin.read_text(encoding="utf-8"), str(chemin.relative_to(CONTENU))
     m = re.match(r"---\n(.*?)\n---\n(.*)", brut, re.S)
@@ -66,8 +61,8 @@ def lire(chemin):
         ERREURS.append(f"{nom} : champ date absent ou mal écrit")
     if "\u2014" in brut:
         ERREURS.append(f"{nom} : tiret cadratin")
-    if re.search(r"wa\.me/\d", brut):
-        ERREURS.append(f"{nom} : numéro de téléphone")
+    if "wa.me" in brut:
+        ERREURS.append(f"{nom} : lien WhatsApp, à retirer (les préférées ont le tag favori)")
     champs.update(corps=m[2], slug=chemin.stem, nom=nom)
     return champs
 
@@ -210,7 +205,7 @@ def en_etapes(titre, texte, nom):
 
 def en_fiche(f):
     """Toute la fiche, rangée par parties. Ce qui n'a pas de place prévue va dans "autres"."""
-    intro, parts = sections(sans_favori(f["corps"]))
+    intro, parts = sections(f["corps"])
     d = {"titre": f["title"], "temps": f["temps"], "minutes": f["minutes"], "resume": en_blocs(sans_images(intro), f["nom"]), "a_savoir": None,
          "ingredients": [], "mise_en_place": [], "etapes": [], "astuce_enfant": [], "deroule": [], "autres": []}
     simples = {"Ingrédients": "ingredients", "Mise en place": "mise_en_place", "Astuce enfant": "astuce_enfant"}
@@ -302,7 +297,7 @@ def deroule(corps, nom):
 
 
 def fiche(f):
-    intro, parts = sections(sans_favori(f["corps"]))
+    intro, parts = sections(f["corps"])
     parts = [(TITRES.get(t, t), c) for t, c in parts]
     parts.sort(key=lambda p: p[0] == "Déroulé")  # le déroulé répète les étapes : à la fin, replié
     noms = [t for t, _ in parts]
