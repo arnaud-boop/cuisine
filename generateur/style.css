@@ -1,0 +1,102 @@
+:root {
+  --fond: #fff; --surface: #f1f4f1; --trait: #d5dbd6; --contour: #7d8780; --texte: #1a1e1b; --second: #525b55;
+  --accent: #17633f; --sur: #fff; --alerte: #8a3b00; --alerte-fond: #fff1de;
+  --barre: calc(56px + env(safe-area-inset-bottom));
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #121512; --surface: #1e231f; --trait: #37403a; --contour: #7f8b83; --texte: #eef1ee; --second: #b1bab4;
+    --accent: #86d3a8; --sur: #121512; --alerte: #ffc58a; --alerte-fond: #33230f;
+  }
+}
+
+/* Base */
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 68px }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 18px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap: break-word }
+main { max-width: 680px; margin: 0 auto; padding: 20px 16px calc(var(--barre) + 24px) }
+h1 { font-size: 24px; line-height: 1.25; margin: 0 0 12px }
+h2 { font-size: 20px; line-height: 1.3; margin: 0 0 8px }
+h3 { font-size: 18px; margin: 20px 0 8px }
+section { margin-top: 32px }
+a { color: var(--accent) }
+button, input { font: inherit; color: inherit }
+small, .second { color: var(--second); font-size: 16px; font-weight: 400 }
+table { border-collapse: collapse; width: 100% }
+td, th { text-align: left; padding: 8px; border-top: 1px solid var(--trait); vertical-align: top }
+.alerte { background: var(--alerte-fond); border-radius: 8px; padding: 14px 16px }
+.alerte h2 { color: var(--alerte) }
+.alerte > :last-child { margin-bottom: 0 }
+main ul:not(.lignes) { padding-left: 20px }
+main ul:not(.lignes) li { margin: 6px 0 }
+
+/* Barre : en bas sur téléphone, en haut sur grand écran */
+nav { position: fixed; left: 0; right: 0; bottom: 0; height: var(--barre); padding-bottom: env(safe-area-inset-bottom); display: flex; background: var(--surface); border-top: 1px solid var(--trait); z-index: 2 }
+nav a { flex: 1; display: grid; place-items: center; font-size: 16px; font-weight: 600; color: var(--second); text-decoration: none; border-top: 3px solid transparent }
+nav a[aria-current] { color: var(--accent); border-color: var(--accent) }
+
+/* Lignes à toucher : soirs, recettes, produits */
+.lignes { list-style: none; margin: 0; padding: 0 }
+.lignes li { border-top: 1px solid var(--trait) }
+.lignes a, .lignes div { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: center; align-content: center; min-height: 52px; padding: 8px 0; color: inherit; text-decoration: none }
+.lignes a b, .lignes div b { font-size: 16px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums }
+.lignes a small, .lignes div small { grid-column: 1 }
+
+/* Menu */
+.soirs a, .soirs div { grid-template-columns: 58px 1fr auto }
+.soirs i { font-style: normal; font-size: 16px; color: var(--second) }
+.soirs i span { display: block; font-size: 16px; margin-right: -12px }
+.soirs a small, .soirs div small { grid-column: 2 }
+.soirs p { margin: -4px 0 0; padding: 0 0 12px 70px; font-size: 16px; color: var(--second) }
+.soirs .passe a, .soirs .passe div { color: var(--second) }
+.soirs .ce-soir { border: 0; border-left: 4px solid var(--accent); border-radius: 8px; background: var(--surface); margin: 0 0 12px; padding: 0 16px }
+.soirs .ce-soir a, .soirs .ce-soir div { display: block; padding: 14px 0 }
+.soirs .ce-soir i { display: block; color: var(--accent); font-weight: 600; margin-bottom: 4px }
+.soirs .ce-soir a > span, .soirs .ce-soir div > span { display: block; font-size: 22px; font-weight: 700; line-height: 1.3; margin-bottom: 4px }
+.soirs .ce-soir small { margin-left: 8px }
+.soirs .ce-soir p { padding: 0 0 14px }
+.menu .autre { margin: 0; border-top: 1px solid var(--trait) }
+.menu .autre a { display: flex; align-items: center; min-height: 52px }
+.soirs + .autre, .second + .autre { margin-top: 24px }
+
+/* Courses */
+#reste { position: sticky; top: 0; margin: 0 -16px; padding: 10px 16px; background: var(--fond); border-bottom: 1px solid var(--trait); font-weight: 600; z-index: 1 }
+#reste + .alerte { margin-top: 16px }
+.courses .alerte { font-size: 16px }
+.courses .alerte h2 { font-size: 16px; margin: 0 }
+.courses label { display: flex; gap: 12px; align-items: center; min-height: 52px; padding: 8px 0; cursor: pointer }
+.courses label span { flex: 1 }
+.courses label small { display: block }
+.courses input { width: 24px; height: 24px; flex: none; margin: 0; accent-color: var(--accent) }
+.courses input:checked + span { color: var(--second); text-decoration: line-through }
+mark { display: inline-block; padding: 1px 8px; border-radius: 8px; font-size: 16px; color: var(--alerte); background: var(--alerte-fond) }
+#decocher { margin-top: 32px }
+details { margin-top: 24px }
+summary { min-height: 48px; display: flex; align-items: center; font-weight: 600; cursor: pointer }
+summary::-webkit-details-marker { display: none }
+summary::before { content: "+"; width: 24px; color: var(--accent); font-size: 22px }
+[open] > summary::before { content: "-" }
+
+/* Recettes */
+#q { width: 100%; height: 48px; padding: 0 12px; background: var(--fond); border: 1px solid var(--contour); border-radius: 8px; -webkit-appearance: none; appearance: none }
+#q::placeholder { color: var(--second); opacity: 1 }
+.puces { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px }
+.puces button, #decocher, #effacer { min-height: 48px; padding: 0 14px; font-size: 16px; background: var(--surface); border: 1px solid var(--trait); border-radius: 8px; cursor: pointer }
+.puces [aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: var(--sur) }
+
+/* Fiche */
+.raccourcis { position: sticky; top: 0; display: flex; gap: 8px; margin: 0 -16px 12px; padding: 6px 16px; background: var(--fond); border-bottom: 1px solid var(--trait); z-index: 1 }
+.raccourcis a { flex: 1; min-height: 48px; display: grid; place-items: center; background: var(--surface); border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 16px }
+.fiche ol { list-style: none; margin: 0; padding: 0; font-size: 19px; line-height: 1.55; counter-reset: etape }
+.fiche ol li { position: relative; padding: 14px 0 14px 36px; border-top: 1px solid var(--trait); counter-increment: etape }
+.fiche ol li::before { content: counter(etape); position: absolute; left: 0; top: 12px; font-weight: 700; font-size: 20px; color: var(--accent) }
+.minute { display: block; font-size: 16px; color: var(--accent) }
+
+@media (min-width: 800px) {
+  nav { top: 0; bottom: auto; height: 56px; padding: 0; border: 0; border-bottom: 1px solid var(--trait); justify-content: center }
+  nav a { flex: 0 0 226px }
+  main { padding: 80px 16px 48px }
+  html { scroll-padding-top: 124px }
+  #reste, .raccourcis { top: 56px }
+}

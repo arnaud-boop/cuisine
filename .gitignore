@@ -15,3 +15,7 @@ quartz/cli/tui/dist/
 
 # Règles de travail : le vrai fichier vit dans le dépôt privé cuisine-data
 CLAUDE.md
+
+# Site construit par generateur/construire.py
+_site
+__pycache__
