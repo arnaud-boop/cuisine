@@ -9,6 +9,16 @@ La barre de recherche en haut à gauche cherche dans le contenu entier des fiche
 
 ## 📖 Fiches complètes
 
+### Prêtes, pas encore cuisinées
+
+- [[boeuf-creme-tagliatelles-brocoli|Bœuf à la crème, tagliatelles, brocoli]] (bœuf, Cookut, 36 min)
+
+### Du 30/12/2026 au 01/01/2027
+
+- [[dahl-couscous-brocoli-oeufs|Dahl de lentilles, couscous, brocoli, œufs]] (végétarien, dahl acheté prêt, 21 min)
+- [[filet-porc-croute-petits-pois|Filet de porc en croûte, petits pois aux lardons]] (porc, four, 1h40 dont 50 min de travail)
+- [[cabillaud-tomate-carottes-pommes-de-terre|Cabillaud à la tomate, carottes et pommes de terre]] (poisson, Cookut, 48 min)
+
 ### Fêtes, du 25 au 28/12/2026
 
 - [[veloute-potimarron-saint-jacques|Velouté de potimarron à la crème, croûtons et noix de Saint-Jacques poêlées]] (saint-jacques, casserole et poêle, 60 min)
@@ -166,14 +176,21 @@ Ces dîners ont été mangés avant que les contraintes actuelles ne soient fix�
 
 | Plat | Raison |
 |---|---|
-| Boulettes et koftas d'agneau | Agneau exclu (odeur, rendement) |
+| Agneau en morceaux ou en côtelettes | Odeur, rendement. Boulettes et saucisses d'agneau acceptées |
 | Saumon poêlé, gnocchis poêlés, brocolini | Saumon jamais à la poêle, gnocchis refusés par l'enfant |
-| Pois chiches, patate douce, chou kale | Chou kale exclu (le chou **rouge**, lui, est autorisé) |
-| Courgettes-poivrons, fajitas aux poivrons | Poivrons et paprika exclus |
+| Courgettes-poivrons, fajitas aux poivrons | Poivron exclu (le paprika en poudre est accepté) |
 | Tout plat à l'ail | Ail exclu |
 | Carbonnade à la bière | Alcool exclu, y compris en cuisson |
 
 ## 🗓️ Historique des dîners
+
+### Du 30/12/2026 au 01/01/2027
+
+| Jour | Plat | Protéine | Féculent | Légume | Base |
+|---|---|---|---|---|---|
+| Mer 30/12 | Dahl de lentilles, couscous, brocoli, œufs | Lentilles, œufs | Couscous complet | Brocoli | Coco-tomate, curry |
+| Jeu 31/12 | Filet de porc en croûte, petits pois aux lardons | Porc | Pâte feuilletée | Petits pois | Moutarde, jus de viande |
+| Ven 01/01 | Cabillaud à la tomate, carottes et pommes de terre | Cabillaud | Pommes de terre | Carottes | Tomate |
 
 ### Fêtes, du 25/12 au 28/12/2026
 
