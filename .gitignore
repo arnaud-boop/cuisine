@@ -1,21 +1,14 @@
-.DS_Store
-.gitignore
-node_modules
-public
-prof
-tsconfig.tsbuildinfo
-.obsidian
-.quartz-cache
-private/
-.replit
-replit.nix
-.quartz/
-quartz/cli/tui/dist/
-.turbo/
+# Site construit par generateur/construire.py
+_site
+__pycache__
 
 # Règles de travail : le vrai fichier vit dans le dépôt privé cuisine-data
 CLAUDE.md
 
-# Site construit par generateur/construire.py
-_site
-__pycache__
+# Jamais dans ce dépôt public
+private/
+vers-cuisine-data/
+
+# Fichiers du Mac et des éditeurs
+.DS_Store
+.obsidian
