@@ -1,7 +1,7 @@
 ---
 title: Goujons de poulet panés, pâtes complètes, haricots verts
 date: 2026-11-07
-tags: [recette, volaille, poele, simple]
+tags: [recette, volaille, poele, simple, favori]
 proteine: poulet
 feculent: pâtes complètes
 legume: haricots verts

@@ -1,7 +1,7 @@
 ---
 title: Riz sauté aux œufs, maïs et petits pois
 date: 2026-11-24
-tags: [recette, oeufs, poele, asiatique]
+tags: [recette, oeufs, poele, asiatique, favori]
 proteine: Œufs
 feculent: Riz
 legume: Maïs, petits pois

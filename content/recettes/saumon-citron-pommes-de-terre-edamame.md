@@ -1,7 +1,7 @@
 ---
 title: Saumon au four au citron, pommes de terre vapeur, edamame
 date: 2026-12-03
-tags: [recette, poisson, four, scandinave]
+tags: [recette, poisson, four, scandinave, favori]
 proteine: Saumon
 feculent: Pommes de terre
 legume: Edamame

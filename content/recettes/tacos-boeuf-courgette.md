@@ -1,7 +1,7 @@
 ---
 title: Tacos maison au bœuf haché et courgette
 date: 2026-11-21
-tags: [recette, boeuf, poele, mexicain]
+tags: [recette, boeuf, poele, mexicain, favori]
 proteine: Bœuf haché
 feculent: Tortillas de blé
 legume: Courgette, maïs, concombre, tomates

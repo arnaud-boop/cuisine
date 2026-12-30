@@ -1,7 +1,7 @@
 ---
 title: Pâtes complètes façon carbonara melkefri, jambon et petits pois
 date: 2026-12-01
-tags: [recette, oeufs, casserole, italien]
+tags: [recette, oeufs, casserole, italien, favori]
 proteine: Œufs et jambon
 feculent: Pâtes complètes
 legume: Petits pois

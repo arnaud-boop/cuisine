@@ -1,7 +1,7 @@
 ---
 title: Mijoté de bœuf aux carottes et champignons
 date: 2026-11-15
-tags: [recette, boeuf, cookut, francais, week-end]
+tags: [recette, boeuf, cookut, francais, week-end, favori]
 proteine: boeuf
 feculent: pâtes complètes
 legume: carottes, champignons

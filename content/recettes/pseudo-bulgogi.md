@@ -1,7 +1,7 @@
 ---
 title: Pseudo bulgogi de boeuf haché
 date: 2026-08-31
-tags: [recette, boeuf, poele, asiatique, cookut]
+tags: [recette, boeuf, poele, asiatique, cookut, favori]
 proteine: boeuf haché
 feculent: pâtes complètes
 legume: carotte et courgette

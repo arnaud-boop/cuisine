@@ -1,7 +1,7 @@
 ---
 title: Burgers de bœuf maison, chou rouge et concombre
 date: 2026-12-04
-tags: [recette, boeuf, poele, americain]
+tags: [recette, boeuf, poele, americain, favori]
 proteine: Bœuf haché
 feculent: Pains à burger
 legume: Chou rouge, concombre, tomates
