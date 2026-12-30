@@ -437,7 +437,10 @@ def courses(f, adresse, listes):
                     c, coches = c + f'<ul class="lignes">{"".join(coches)}</ul>', []
                 suite.append(l or "")
                 continue
-            texte = re.sub(r",? ?étiquette à lire", "", m[1])
+            # Le remplaçant ("Sinon : ...") a sa propre ligne, et chacun garde sa pastille "étiquette à lire"
+            (texte, pastille), (sinon, pastille2) = (
+                (re.sub(r",? ?étiquette à lire", "", x).strip(" .,"), " <mark>étiquette à lire</mark>" if "étiquette à lire" in x else "")
+                for x in m[1].partition("Sinon : ")[::2])
             produit, _, reste = texte.partition(" : ")
             quantite, _, note = reste.partition(". ")
             cle = simple(re.sub(r"\(.*?\)", "", produit))
@@ -446,8 +449,9 @@ def courses(f, adresse, listes):
                 cle += f" {vus[cle]}"
             coches.append(f'<li><label><input type="checkbox" data-cle="{cle}"><span>{ligne(produit, f["nom"])}'
                           + (f" <b>{ligne(quantite, f['nom'])}</b>" if quantite else "")
-                          + (" <mark>étiquette à lire</mark>" if texte != m[1] else "")
-                          + (f"<small>{ligne(note, f['nom'])}</small>" if note else "") + "</span></label></li>")
+                          + pastille
+                          + (f"<small>{ligne(note, f['nom'])}</small>" if note else "")
+                          + (f'<small class="sinon">Sinon : {ligne(sinon, f["nom"])}{pastille2}</small>' if sinon else "") + "</span></label></li>")
             total += rang == "rayons"
         c += markdown("\n".join(suite), f["nom"])
         nom = echappe(nom)

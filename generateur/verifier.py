@@ -94,6 +94,10 @@ for source, nom, permis in (
     corps = (C / source).read_text(encoding="utf-8").split("---\n", 2)[2]
     if perdu := mots(sans_balisage(re.sub(permis, "", corps, flags=re.M))) - mots("".join(pages[nom].texte)):
         fautes.append(f"{nom} : texte perdu {dict(perdu)}")
+liste = re.search(r"\[\[(courses-[\d-]+)", (C / "index.md").read_text(encoding="utf-8"))[1]
+voulu = sum(l.count("étiquette à lire") for l in (C / f"{liste}.md").read_text(encoding="utf-8").split("\n") if l.startswith("- ["))
+if voulu != (S / "courses.html").read_text(encoding="utf-8").count("<mark>"):
+    fautes.append(f"courses.html : il faut {voulu} pastilles \"étiquette à lire\"")  # allergie au lait : aucune ne doit se perdre
 accueil = "".join(pages["index.html"].texte)
 for slug in re.findall(r"^\|.*?\[\[(?:recettes/)?([\w-]+)", (C / "index.md").read_text(encoding="utf-8"), re.M):
     if titre(fiches[slug]) not in accueil:

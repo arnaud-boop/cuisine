@@ -91,6 +91,7 @@ nav a[aria-current], nav a:active { background: var(--barre-actif) }
 .courses label span { flex: 1 }
 .courses label small { display: block }
 .courses label b { white-space: normal }
+.courses input:not(:checked) + span .sinon { color: var(--encre) }
 .courses input { appearance: none; -webkit-appearance: none; width: 26px; height: 26px; flex: none; margin: 0; border: 2px solid var(--contour); border-radius: 8px; background: var(--surface); display: grid; place-items: center }
 .courses input:checked { background: var(--encre); border-color: var(--encre) }
 .courses input:checked::after { content: ""; width: 7px; height: 13px; margin-top: -3px; border: solid var(--fond); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg) }
