@@ -17,7 +17,7 @@ Jeudi, le filet peut se préparer dans l'après-midi : le soir, il ne reste que 
 
 ## ⚠️ Les étiquettes à lire cette semaine
 
-Pâte feuilletée, lardons, bouillon, pain et margarine. Chercher *melk*, *smør*, *myse*, *melkepulver* dans la liste d'ingrédients.
+Pâte à tarte, lardons, bouillon, pain et margarine. Chercher *melk*, *smør*, *myse*, *melkepulver* dans la liste d'ingrédients.
 
 ## Liens
 

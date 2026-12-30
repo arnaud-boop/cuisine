@@ -189,7 +189,7 @@ Ces dîners ont été mangés avant que les contraintes actuelles ne soient fix�
 | Jour | Plat | Protéine | Féculent | Légume | Base |
 |---|---|---|---|---|---|
 | Mer 30/12 | Dahl de lentilles, couscous, brocoli, œufs | Lentilles, œufs | Couscous complet | Brocoli | Coco-tomate, curry |
-| Jeu 31/12 | Filet de porc en croûte, petits pois aux lardons | Porc | Pâte feuilletée | Petits pois | Moutarde, jus de viande |
+| Jeu 31/12 | Filet de porc en croûte, petits pois aux lardons | Porc | Pâte à tarte | Petits pois | Moutarde, jus de viande |
 | Ven 01/01 | Cabillaud à la tomate, carottes et pommes de terre | Cabillaud | Pommes de terre | Carottes | Tomate |
 
 ### Fêtes, du 25/12 au 28/12/2026
