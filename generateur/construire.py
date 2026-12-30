@@ -391,17 +391,22 @@ def menu(f, adresse):
                      f'<b>{echappe(temps)}</b>' + (f"<small>{echappe(note)}</small>" if note else ""))
         soirs.append(dict(date=date_du_soir(jour, datetime.date.fromisoformat(f["date"]), f["nom"]), midi=bool({"dejeuner", "midi"} & set(simple(jour + " " + repas).split())),
                           plat=plat, temps=fait["temps"] if fait else temps, minutes=fait["minutes"] if fait else None, cibles=cibles, notes=[f"Avec : [[{c}]]" for c in cibles[1:]], html=f'<a href="{SITE}recettes/{fait["slug"]}">{interieur}</a>' if fait else f"<div>{interieur}</div>"))
-    # Une phrase qui commence par un jour ("Jeudi, ...") va sous ce jour, avec celles qui la suivent
-    apres = []
+    # Une phrase qui commence par un jour ("Jeudi, ...", "Samedi soir, ...") va sous ce repas, avec celles qui la suivent.
+    # Tout le reste va après le menu et, sans exception, dans les notes de semaine.json.
+    apres, hors = [], []
     for bloc in re.split(r"\n\s*\n", re.sub(r"^(#|\|).*$", "", intro, flags=re.M).strip()):
         if re.match(r"- |\d+\. ", bloc):
             apres.append(markdown(bloc, f["nom"]))
+            hors.append(bloc)
             continue
         soir, reste = None, []
         for phrase in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ*\[])", bloc):
             if (mots := simple(phrase).split()) and mots[0] in JOURS:
-                soir = next((s for s in soirs if s["date"].weekday() == JOURS.index(mots[0])), None)
+                du_jour = [s for s in soirs if s["date"].weekday() == JOURS.index(mots[0])]
+                moment = {"soir": False, "midi": True}.get(mots[1] if len(mots) > 1 else "")
+                soir = next((s for s in du_jour if s["midi"] == moment), du_jour[0] if du_jour else None)
             (soir["notes"] if soir else reste).append(phrase)
+        hors.append(" ".join(reste))
         if reste and simple(" ".join(reste)) != "3 personnes tous les soirs":
             apres.append(f'<p class="second">{ligne(" ".join(reste), f["nom"])}</p>')
     # Les étiquettes sont dans la liste de courses, les liens habituels dans la barre du bas
@@ -412,7 +417,8 @@ def menu(f, adresse):
     corps = "".join(f'<li data-date="{s["date"]}"{" data-midi" if s["midi"] else ""}>{s["html"]}'
                     + (f'<p>{ligne(" ".join(s["notes"]), f["nom"])}</p>' if s["notes"] else "") + "</li>" for s in soirs)
     page(adresse, titre, f'<h1>{echappe(titre)}</h1><ul class="lignes soirs">{corps}</ul>' + "".join(apres), "menu", "menu")
-    return {"titre": titre, "debut": f'{min(s["date"] for s in soirs)}', "fin": f'{max(s["date"] for s in soirs)}', "repas": [
+    notes = [{"titre": t, "blocs": en_blocs(c, f["nom"])} for t, c in [("", "\n\n".join(hors)), *parts] if t != "Liens" and c.strip()]
+    return {"titre": titre, "debut": f'{min(s["date"] for s in soirs)}', "fin": f'{max(s["date"] for s in soirs)}', "notes": notes, "repas": [
         {"date": f'{s["date"]}', "moment": "midi" if s["midi"] else "soir", "titre": "".join(m["texte"] for m in morceaux(s["plat"], f["nom"])),
          "temps": s["temps"], "minutes": s["minutes"], "slug": s["cibles"][0] if s["cibles"] else None, "autres_fiches": s["cibles"][1:],
          "a_faire": morceaux(" ".join(s["notes"][len(s["cibles"][1:]):]), f["nom"])} for s in soirs]}

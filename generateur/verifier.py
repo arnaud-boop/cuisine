@@ -87,8 +87,10 @@ for nom in sorted(attendues & publiees):
     vu = mots("".join(pages[nom].texte))
     if voulu != vu:
         fautes.append(f"{nom} : texte différent, perdu {dict(voulu - vu)}, ajouté {dict(vu - voulu)}")
+menus = {t.stem: t.read_text(encoding="utf-8") for t in C.glob("*.md") if f"{t.stem}.html" in pages and not t.stem.startswith("courses")
+         and "http-equiv" not in (S / f"{t.stem}.html").read_text(encoding="utf-8")}  # les menus publiés : la semaine, et les fêtes si l'accueil les cite
 for source, nom, permis in (
-        ("index.md", "index.html", r"^3 personnes tous les soirs\.$|^## .*étiquettes[^#]*|^## Liens[^#]*|^\|.*$"),
+        *((f"{m}.md", f"{m}.html", r"^3 personnes tous les soirs\.$|^## .*étiquettes[^#]*|^## Liens[^#]*|^\|.*$") for m in menus),
         (re.search(r"\[\[(courses-[\d-]+)", (C / "index.md").read_text(encoding="utf-8"))[1] + ".md", "courses.html",
          r"^# Liste de courses|^Touche la petite case.*$|^## .*placards.*$|étiquette à lire")):
     corps = (C / source).read_text(encoding="utf-8").split("---\n", 2)[2]
@@ -145,8 +147,7 @@ def textes(x):
 
 semaine = json.loads((S / "semaine.json").read_text(encoding="utf-8"))
 repas = [r for p in semaine["periodes"] for r in p["repas"]]
-menus = [t.read_text(encoding="utf-8") for t in C.glob("*.md") if f"{t.stem}.html" in pages and "http-equiv" not in (S / f"{t.stem}.html").read_text(encoding="utf-8")]
-rangees = [l for t in menus for l in re.findall(r"^\| \*\*(.+)$", t, re.M)]
+rangees = [l for t in menus.values() for l in re.findall(r"^\| \*\*(.+)$", t, re.M)]
 if len(repas) != len(rangees):
     fautes.append(f"semaine.json : {len(repas)} repas au lieu de {len(rangees)}")
 for r in repas:
@@ -156,6 +157,10 @@ for r in repas:
         fautes.append(f"semaine.json : aucun menu n'a ce repas, {r['date']} {r['moment']} {r['titre']}")
     if not set(filter(None, [r["slug"], *r["autres_fiches"]])) <= set(semaine["fiches"]):
         fautes.append(f"semaine.json : il manque la fiche de {r['titre']}")
+voulu = mots(" ".join(sans_balisage(re.sub(r"^\|.*$|^## Liens[^#]*", "", t.split("---\n", 2)[2], flags=re.M)) for t in menus.values()))
+vu = mots(" ".join(f'{p["titre"]} {textes(p["notes"])} ' + " ".join(textes(r["a_faire"]) for r in p["repas"]) for p in semaine["periodes"]))
+if voulu != vu:
+    fautes.append(f"semaine.json, texte des menus : perdu {dict(voulu - vu)}, ajouté {dict(vu - voulu)}")
 for slug, f in semaine["fiches"].items():
     corps = re.sub(r"^⭐ \[Mettre en favori\].*$|^\| Minute \| Action \|$|^## \W*(Ingrédients|Mise en place|Étapes|Astuce enfant|Timing)$", "", fiches[slug].split("---\n", 2)[2], flags=re.M)
     corps = re.sub(r"^\d+\. (\*\*Minutes?)?|Make-ahead", lambda m: "À l'avance" if m[0] == "Make-ahead" else "", corps, flags=re.M)
