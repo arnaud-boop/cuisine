@@ -12,6 +12,8 @@ temps: 48 min
 
 Tout cuit dans la même poêle : les légumes d'abord, le poisson à la fin, posé sur la sauce tomate. Léger, et facile un lendemain de fête.
 
+Variante avec un poulet acheté déjà cuit : [[poulet-roti-tomate-carottes-pommes-de-terre|Poulet rôti à la tomate, carottes et pommes de terre]].
+
 ## ⚠️ À savoir
 
 - **Les pommes de terre cuisent d'abord dans le bouillon, sans la tomate** : l'acidité de la tomate les empêche de devenir tendres.

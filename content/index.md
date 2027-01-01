@@ -11,13 +11,13 @@ date: 2026-12-30
 | --- | --- | --- |
 | **Mer 30** | [[recettes/dahl-couscous-brocoli-oeufs\|Dahl de lentilles, couscous, brocoli, œufs]] | 21 min |
 | **Jeu 31** | [[recettes/filet-porc-croute-petits-pois\|Filet de porc en croûte, petits pois aux lardons]] | 1h40, dont 50 min de travail |
-| **Ven 1er** | [[recettes/cabillaud-tomate-carottes-pommes-de-terre\|Cabillaud à la tomate, carottes et pommes de terre]] | 48 min |
+| **Ven 1er** | [[recettes/poulet-roti-tomate-carottes-pommes-de-terre\|Poulet rôti à la tomate, carottes et pommes de terre]] | 48 min |
 
-Jeudi, le filet peut se préparer dans l'après-midi : le soir, il ne reste que la cuisson et les petits pois. Jeudi soir, passer le cabillaud du congélateur au frigo.
+Jeudi, le filet peut se préparer dans l'après-midi : le soir, il ne reste que la cuisson et les petits pois.
 
 ## ⚠️ Les étiquettes à lire cette semaine
 
-Pâte à tarte, lardons, bouillon, pain et margarine. Chercher *melk*, *smør*, *myse*, *melkepulver* dans la liste d'ingrédients.
+Pâte à tarte, lardons, poulet déjà cuit, bouillon, pain et margarine. Chercher *melk*, *smør*, *myse*, *melkepulver* dans la liste d'ingrédients.
 
 ## Liens
 
