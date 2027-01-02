@@ -1,7 +1,6 @@
 ---
 title: "Penne à la butternut et au jambon cru"
-date: 2026-12-30
-draft: true
+date: 2027-01-02
 tags: [recette, jambon, cookut, italien]
 proteine: jambon cru
 feculent: penne complètes
@@ -9,7 +8,7 @@ legume: butternut
 temps: 37 min
 ---
 
-⏱️ **37 min** (préparation 21, cuisson 16) · 🥓 Jambon cru · 🍝 Penne complètes · 🎃 Butternut · 👨‍👩‍👧 3 personnes
+⏱️ **37 min** (préparation 21, cuisson 16) · 🥓 Jambon cru · 🍝 Penne complètes · 🎃 Butternut · 👨‍👩‍👧 3 personnes, et une petite portion pour le lendemain
 
 La moitié de la butternut s'écrase et devient la sauce, l'autre moitié reste en dés. Le jambon grillé donne le sel et le croquant. C'est crémeux sans crème.
 
@@ -26,18 +25,19 @@ La moitié de la butternut s'écrase et devient la sauce, l'autre moitié reste 
 - 120 g de jambon cru en tranches fines (*spekeskinke* ou *serrano*)
 - 2 c. à soupe d'huile d'olive
 - 1 oignon jaune (*gul løk*), émincé
-- 400 g de chair de butternut (*gresskar*), soit une petite moitié d'une courge de 1,2 kg, en dés de 1 cm
+- 500 g de chair de butternut (*gresskar*), soit environ la moitié d'une courge de 1,2 kg, en dés de 1 cm
 - 1/2 c. à café de thym séché
 - 1 pincée de muscade (*muskat*)
 - 200 ml d'eau chaude
-- 250 g de penne complètes (*fullkorn*)
-- 1 c. à soupe de jus de citron
+- 300 g de penne complètes (*fullkorn*)
+- 2 c. à café de vinaigre de vin blanc (*hvitvinseddik*)
 - 1 c. à soupe d'huile d'olive, à la fin
 - Sel, poivre
 
 ## 🔁 Si tu ne trouves pas
 
-- **Butternut** : 400 g de patate douce (*søtpotet*), épluchée, en dés de 1 cm. Compter 15 minutes au lieu de 12. Le plat prend alors 40 minutes.
+- **Butternut** : 500 g de patate douce (*søtpotet*), épluchée, en dés de 1 cm. Compter 15 minutes au lieu de 12. Le plat prend alors 40 minutes.
+- **Penne complètes** : macaronis complets (*makaroni fullkorn*), le temps du paquet.
 
 ## Étapes
 
@@ -48,7 +48,7 @@ La moitié de la butternut s'écrase et devient la sauce, l'autre moitié reste 
 5. **Minute 22.** Penne dans l'eau bouillante, **couvercle ouvert**, 1 minute de moins que le temps du paquet (en général 10 à 11 minutes).
 6. **Minute 33.** Écraser la moitié de la butternut à la fourchette, directement dans la Cookut. Prélever une tasse d'eau des pâtes, puis égoutter.
 7. **Minute 34.** Verser les penne dans la Cookut avec 50 ml d'eau des pâtes. **Feu vif, 1 à 2 minutes** en mélangeant : la sauce doit enrober chaque penne. Trop épais, ajouter un peu d'eau.
-8. **Minute 36.** Hors du feu, ajouter le citron et l'huile d'olive. **Goûter** : sel, poivre, encore du citron si c'est trop doux. Parsemer de jambon et servir tout de suite.
+8. **Minute 36.** Hors du feu, ajouter le vinaigre et l'huile d'olive. **Goûter** : sel, poivre, encore un peu de vinaigre si c'est trop doux. Parsemer de jambon et servir tout de suite.
 
 ## 🧒 Astuce enfant
 
@@ -64,7 +64,7 @@ Lui écraser toute la butternut : elle a des pâtes à la sauce orange, sans mor
 | 22 | Penne |
 | 33 | Écraser, garder l'eau, égoutter |
 | 34 | Tout ensemble, 2 min |
-| 36 | Citron, huile, jambon |
+| 36 | Vinaigre, huile, jambon |
 | 37 | À table |
 
 ## Make-ahead
